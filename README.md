@@ -5,427 +5,301 @@
 <h1 align="center">Stream Tube</h1>
 
 <p align="center">
-  <strong>Ứng dụng YouTube gốc — không quảng cáo, không theo dõi — cho Windows, Linux, Android, macOS và iOS</strong><br>
-  <em>A native, ad-free, privacy-first YouTube client for Windows, Linux, Android, macOS and iOS.</em><br>
-  No browser, no ads, no tracking. SponsorBlock, DeArrow and Return YouTube Dislike built in.
+  <strong>Ứng dụng YouTube gốc — không quảng cáo, không theo dõi — cho Windows, Linux, Android, macOS và iOS</strong>
 </p>
 
 <p align="center">
-  <a href="README.vi.md"><b>🇻🇳 Tiếng Việt</b></a> ·
-  <a href="#english-documentation"><b>🇬🇧 English</b></a> ·
-  <a href="https://github.com/minhvuong097/Stream-Tube/releases/tag/apple-build-2026-12-25"><b>🍎 Tải bản Apple</b></a>
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20Android%20%7C%20macOS%20%7C%20iOS-0078D6" alt="Windows, Linux, Android, macOS và iOS">
+  <img src="https://img.shields.io/badge/built%20with-Rust%20%26%20Kotlin%20%26%20Swift-B7410E" alt="Rust, Kotlin và Swift">
+  <img src="https://img.shields.io/badge/license-MIT-green" alt="Giấy phép MIT">
+  <img src="https://img.shields.io/badge/ads-none-FF0033" alt="Không quảng cáo">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20Android%20%7C%20macOS%20%7C%20iOS-0078D6" alt="Windows, Linux, Android, macOS, and iOS">
-  <img src="https://img.shields.io/github/v/release/Avaneesh-Inamdar/Stream-Tube-Desktop?include_prereleases&sort=semver&label=release" alt="Latest release">
-  <a href="https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases"><img src="https://img.shields.io/github/downloads/Avaneesh-Inamdar/Stream-Tube-Desktop/total?label=downloads&color=FF0033&cacheSeconds=3600" alt="Total downloads"></a>
-  <img src="https://img.shields.io/badge/built%20with-Rust%20%26%20Kotlin%20%26%20Swift-B7410E" alt="Rust, Kotlin and Swift">
-  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
-</p>
-
-<h3 align="center">🍎 Stream Tube for Apple (macOS + iOS)</h3>
-
-<p align="center">
-  Bản dựng sẵn cho iPhone/iPad và Mac:<br>
-  <a href="https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-iOS-unsigned.ipa"><b>Tải StreamTube-iOS-unsigned.ipa</b></a> ·
-  <a href="https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-macOS.zip">StreamTube-macOS.zip</a> ·
-  <a href="Apple/README.md">Hướng dẫn &amp; mã nguồn</a>
-</p>
-
-<h3 align="center">📱 Stream Tube for Android is out!</h3>
-
-<p align="center">
-  The same ad-free, private YouTube experience on your phone, with your Home, subscriptions and history synced from your Google account.<br>
-  <a href="https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/tag/android-v1.2.4"><b>Download StreamTube-Android-1.2.4.apk</b></a> · <a href="#stream-tube-for-android">See what it can do</a>
+  <a href="https://github.com/minhvuong097/Stream-Tube/releases/tag/apple-build-2026-12-25"><b>🍎 Bản dựng Apple mới nhất (macOS + iOS)</b></a>
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/home.png" alt="Home feed" width="900">
+  <a href="docs/screenshots/home.png"><img src="docs/screenshots/home.png" alt="Giao diện trang chủ Stream Tube" width="900"></a>
 </p>
 
----
+## Giới thiệu
 
-## 🇻🇳 Tiếng Việt
+**Stream Tube** là ứng dụng YouTube gốc (native) dành cho **Windows, Linux, Android, macOS và iOS** — không cần mở trình duyệt, không quảng cáo, không theo dõi người dùng. Ứng dụng được viết riêng cho từng nền tảng bằng các công nghệ hiện đại: **Rust + GPUI + libmpv** trên máy tính, **Kotlin + Jetpack Compose + Media3** trên Android và **SwiftUI + AVFoundation** trên Apple.
 
-**Stream Tube** là ứng dụng YouTube gốc (native), **không quảng cáo, không theo dõi**, dành cho **Windows, Linux, Android, macOS và iOS**. Ứng dụng dùng công nghệ gốc của từng nền tảng — **Rust + GPUI + libmpv** trên máy tính, **Kotlin + Jetpack Compose + Media3** trên Android và **SwiftUI + AVFoundation** trên Apple — với **SponsorBlock**, **DeArrow** và **Return YouTube Dislike** tích hợp sẵn.
+Các tính năng cộng đồng như **SponsorBlock**, **DeArrow** và **Return YouTube Dislike** đều được tích hợp sẵn. Dữ liệu của bạn được lưu cục bộ trên thiết bị; bạn có thể sử dụng mà không cần tài khoản, hoặc đăng nhập để đồng bộ trang chủ, đăng ký, lịch sử xem và danh sách phát.
 
-- 🚫 **Không quảng cáo, không theo dõi**: phát trực tiếp luồng video, không tải quảng cáo, không thu thập dữ liệu.
-- 🎬 **Đầy đủ tính năng**: Trang chủ, Shorts, Đăng ký, Tìm kiếm có bộ lọc, kênh, danh sách phát, thư viện cục bộ, phụ đề, chương, tốc độ phát, PiP, phát nền.
-- 👤 **Tài khoản tùy chọn**: dùng hoàn toàn cục bộ không cần đăng nhập, hoặc đăng nhập để đồng bộ Trang chủ, đăng ký, lịch sử xem và danh sách phát.
-- 📥 **Tải ngoại tuyến**: tải video hoặc chỉ âm thanh, phát lại ngay trong ứng dụng.
-- 🧹 **Ít nhiễu**: SponsorBlock theo từng loại phân đoạn, DeArrow, Return YouTube Dislike, ẩn Shorts / live / video đã xem, chặn kênh và từ khóa.
-- 🌐 **Hơn 14 ngôn ngữ giao diện**, có **Tiếng Việt**, cùng proxy HTTP/SOCKS và chế độ chỉ IPv4.
+> Đây là bản fork bổ sung **ứng dụng Apple native (macOS 14+ / iOS 17+)** cùng tài liệu tiếng Việt. Mã nguồn ứng dụng Apple nằm trong [`Apple/`](Apple/README.md).
 
-### Tải về và cài đặt
+## Tính năng nổi bật
 
-| Nền tảng | Yêu cầu | Bản dựng |
+### Không quảng cáo, không theo dõi
+
+- Không quảng cáo trước, giữa hay phủ lên video: ứng dụng phát trực tiếp luồng video nên quảng cáo không được tải về.
+- Không video được tài trợ, banner hay thẻ quảng cáo trong Trang chủ, Tìm kiếm và Shorts.
+- Đoạn quảng cáo do nhà sáng tạo lồng trong video được **SponsorBlock** tự động bỏ qua.
+- Không cần cài đặt hay cập nhật trình chặn quảng cáo — quảng cáo đơn giản không nằm trong luồng phát của ứng dụng.
+
+### Xem video và điều hướng
+
+- Trang chủ, Shorts, Đăng ký, các danh mục Khám phá, kênh (gồm khóa học và chương trình) và danh sách phát.
+- Tìm kiếm với bộ lọc, gợi ý, lịch sử tìm kiếm và tải thêm kết quả khi cuộn.
+- Trang chủ cá nhân hóa ngay cả khi không đăng nhập: mục "Dành cho bạn" dựa trên nội dung bạn đã xem và tìm kiếm, kết hợp video mới từ các kênh đã đăng ký.
+- Chip *Recently uploaded* trên Trang chủ: video mới trong hai tuần gần nhất, sắp xếp mới nhất trước.
+- Tua video, tốc độ phát, chất lượng từ 360p đến 4K, phụ đề tùy chỉnh (phông chữ, màu, độ mờ, nền, viền), chương và ảnh xem trước khi kéo thanh tua.
+- Ghi nhớ vị trí đang xem, chất lượng và tốc độ phát; tự động phát video tiếp theo, lặp lại, phát cả danh sách phát như hàng đợi.
+- Hỗ trợ live stream (có live chat ở bản máy tính/Android), Shorts ở trình phát dọc, bảng chương bên cạnh trình phát và ảnh động GIF/bộ nhận diện cảm xúc trong bình luận.
+- Phím tắt cho phát/tạm dừng, tua, âm lượng, phụ đề, toàn màn hình, rạp hát, PiP và hàng đợi.
+- **Phát nền & Picture-in-Picture**: xuất hiện trên màn hình chính (bản máy tính), cửa sổ nổi hoặc mini-player; chế độ *Theater* và toàn màn hình.
+- **Chế độ âm thanh**: chỉ tải luồng âm thanh cho podcast, nhạc và hội thảo, tiết kiệm dung lượng.
+
+### Tài khoản và đồng bộ
+
+- **Đăng ký không cần tài khoản**: nguồn cấp đăng ký được xây dựng cục bộ bằng cách tải trực tiếp từng kênh (Atom/RSS).
+- Đăng nhập bằng tài khoản Google để có Trang chủ, đăng ký, danh sách phát, lượt thích và nút đăng ký của riêng bạn.
+- Trên bản máy tính, Stream Tube mở `youtube.com/activate` với mã đăng nhập đã điền sẵn; lịch sử xem và tìm kiếm gần đây được nhập tự động sau khi đăng nhập.
+- **Thư viện cục bộ**: Watch later, Liked videos, Favorites, danh sách phát tự tạo (tạo/đổi tên/xóa, thêm/bỏ video), lịch sử xem và tìm kiếm gần đây.
+- **Nhập / xuất dữ liệu**: nhập từ YouTube Takeout, NewPipe, FreeTube hoặc OPML; xuất sang NewPipe JSON, CSV của YouTube, OPML hoặc bản sao lưu đầy đủ.
+
+### Cộng đồng: SponsorBlock, DeArrow, Return YouTube Dislike
+
+- **SponsorBlock**: bỏ qua tự động, hỏi trước, chỉ hiển thị trên thanh tua hoặc bỏ qua cho từng loại phân đoạn; phân đoạn hiển thị theo màu loại trên thanh tua; dùng được Private ID của riêng bạn và xem thống kê đóng góp.
+- **DeArrow**: tiêu đề và ảnh thu nhỏ do cộng đồng đóng góp để bạn thấy đúng nội dung video.
+- **Return YouTube Dislike**: hiển thị số lượt không thích và tỷ lệ phần trăm.
+- **Bộ lọc nội dung**: ẩn Shorts, live, video công chiếu, video dành cho thành viên, video đã xem, bình luận, video liên quan, mô tả, chương, ảnh đại diện kênh, số lượt xem và mục Khám phá. Chặn kênh hoặc từ khóa trên mọi nguồn cấp; nhập danh sách chặn từ FreeTube.
+
+### Tải xuống và xem ngoại tuyến
+
+- **Bản máy tính**: tải video hoặc âm thanh ở mọi chất lượng qua `yt-dlp` (có thể tải `yt-dlp` và FFmpeg ngay trong ứng dụng trên Windows/Linux), kèm chương SponsorBlock và tiến độ tải.
+- Chọn định dạng *MP4 (H.264 + AAC, 1080p)* để phát trên TV và đầu phát cũ; lưu phụ đề dạng `.txt` hoặc `.srt`.
+- **Bản Apple**: tải HLS (playlist master/media và toàn bộ phân đoạn) hoặc luồng progressive MP4; hàng đợi có tiến độ, tạm hủy, thử lại, xóa và phát ngoại tuyến ngay trong ứng dụng.
+- **Bản Android**: tải nền qua WorkManager (MP4 hoặc M4A chỉ âm thanh) vào bộ nhớ ứng dụng hoặc thư mục `Download/Stream Tube`.
+
+### Giao diện và tùy biến
+
+- Giao diện Tối / Sáng / Theo hệ thống, màu nhấn tùy chọn, phong cách bo góc ảnh thu nhỏ, mật độ và tỷ lệ giao diện.
+- Hơn 14 ngôn ngữ giao diện (gồm **Tiếng Việt**) trong *Cài đặt → Chung → Ngôn ngữ ứng dụng*.
+- Tự kiểm tra bản cập nhật mới khi khởi động và cài đặt trong một lần bấm (bản máy tính, Android); mọi bản tải về được kiểm tra SHA-256 trước khi sử dụng.
+- **Proxy HTTP/HTTPS hoặc SOCKS** cho duyệt, phát video, ảnh thu nhỏ, tải xuống và đăng nhập.
+- **Chế độ chỉ IPv4**, chọn máy khách phát (TV, visionOS, Android VR hoặc yt-dlp) trên bản máy tính.
+
+## Nền tảng và tải xuống
+
+| Nền tảng | Yêu cầu | Bản dựng / cách cài |
 | --- | --- | --- |
-| **iPhone / iPad** | iOS 17+ | [StreamTube-iOS-unsigned.ipa](https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-iOS-unsigned.ipa) — IPA chưa ký, cần ký bằng Sideloadly/AltStore với Apple ID cá nhân |
-| **Mac** | macOS 14+ (Apple Silicon) | [StreamTube-macOS.zip](https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-macOS.zip) |
-| **Android** | Android 8.0+ | [StreamTube-Android-1.2.4.apk](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/tag/android-v1.2.4) |
-| **Windows** | Windows 10/11 64-bit | [StreamTube-*-setup.exe / bản portable](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases) |
-| **Linux** | x86_64 | [.deb / .rpm / AppImage / .tar.gz](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases) |
+| **iPhone / iPad** | iOS / iPadOS 17.0+ | [`StreamTube-iOS-unsigned.ipa`](https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-iOS-unsigned.ipa) (chưa ký — xem hướng dẫn bên dưới) |
+| **Mac** | macOS 14.0+ (Apple Silicon) | [`StreamTube-macOS.zip`](https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-macOS.zip) |
+| **iOS Simulator** | Mac có Xcode | [`StreamTube-iOS-Simulator.zip`](https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-iOS-Simulator.zip) |
+| **Android** | Android 8.0+ (API 26+) | [`StreamTube-Android-1.2.4.apk`](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/tag/android-v1.2.4) |
+| **Windows** | Windows 10/11 64-bit | [`StreamTube-*-setup.exe`](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases) (hoặc bản portable `.zip`) |
+| **Linux** | x86_64 | [`.deb`, `.rpm`, AppImage, `.tar.gz`](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases) |
 
-**Cài lên iPhone/iPad:** tải Sideloadly (hoặc AltStore) trên máy tính → kéo file IPA vào → nhập Apple ID → bấm **Start** → trên iPhone vào **Cài đặt → Cài đặt chung → VPN & Quản lý thiết bị** để tin cậy chứng chỉ. Apple ID miễn phí cần ký lại sau mỗi 7 ngày.
+> Bản macOS dành cho Apple Silicon (arm64). Bản desktop Windows/Linux và Android là sản phẩm gốc từ dự án nguồn; xem [Releases của dự án gốc](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases).
 
-**Tự build không cần máy Mac:** vào tab **Actions** → workflow **Apple** → **Run workflow**. Workflow dùng runner `macos-15-intel`, build và chạy kiểm thử cả macOS lẫn iOS Simulator, rồi xuất các artifact `StreamTube-macOS`, `StreamTube-iOS-Simulator`, `StreamTube-iOS-unsigned`. Bản build gần nhất đã pass toàn bộ (run [#51812947237](https://github.com/minhvuong097/Stream-Tube/actions/runs/51812947237)).
+## Stream Tube cho Apple (macOS + iOS)
 
-📖 **Tài liệu đầy đủ bằng tiếng Việt:** [`README.vi.md`](README.vi.md) — mô tả chi tiết tính năng, cài đặt, build từ mã nguồn, kiến trúc dự án và ghi công.
+Thư mục [`Apple/`](Apple/README.md) chứa ứng dụng **SwiftUI + AVFoundation** dùng chung lõi cho **macOS 14+** và **iOS 17+**, không có thư viện bên thứ ba, không quảng cáo và không thu thập dữ liệu.
 
----
+**Tính năng chính**
 
-<a id="english-documentation"></a>
-## 🇬🇧 English documentation
+- Giao diện gốc: `TabView` trên iOS, `NavigationSplitView` với sidebar và menu macOS trên Mac; giao diện Sáng/Tối/Hệ thống, màu nhấn tùy chọn.
+- Trang chủ, Khám phá, Tìm kiếm với bộ lọc YouTube (mã hóa protobuf), gợi ý và lịch sử tìm kiếm; mở liên kết YouTube, `youtu.be`, `streamtube://`, `@handle`, ID video/kênh/playlist.
+- Trình phát `AVPlayerViewController` (iOS) / `AVPlayerView` (macOS): HLS từ máy khách `VISIONOS` / `IOS` (dự phòng MP4 progressive), phụ đề WebVTT, chương, chọn chất lượng, tốc độ phát, tự động phát video kế tiếp, ghi nhớ vị trí xem.
+- Shorts dạng trình phát dọc, tự chuyển bài, tắt/bật tiếng.
+- **SponsorBlock**, **DeArrow**, **Return YouTube Dislike** và bình luận (chỉ đọc).
+- Kênh, danh sách phát, thư viện cục bộ (Watch later, Liked videos, Favorites, playlist tự tạo, lịch sử xem) và nguồn cấp đăng ký cục bộ từ Atom/RSS.
+- **Đăng nhập OAuth thiết bị kiểu TV** (`youtube.com/activate`), token lưu trong **Keychain**; thích/không thích, đăng ký/hủy đăng ký kênh. Không đăng bình luận và không đọc cookie trình duyệt.
+- **Tải ngoại tuyến**: HLS hoặc MP4, chọn chất lượng tối đa 2160p, chế độ chỉ tải âm thanh; proxy HTTP/HTTPS hoặc SOCKS.
+- Phát nền trên iOS, điều khiển từ Trung tâm điều khiển / màn hình khóa, `PrivacyInfo.xcprivacy` (không theo dõi, không thu thập dữ liệu).
 
-The original English documentation follows below.
+### Cài Stream Tube lên iPhone / iPad
 
-## Why
+IPA được build ở chế độ Release cho arm64 nhưng **chưa được ký** (không có chứng chỉ Apple Developer). Bạn cần ký lại bằng Apple ID cá nhân trước khi cài lên thiết bị:
 
-I wanted YouTube on my desktop without keeping a browser tab open, and without the
-ads, autoplaying junk and sponsor reads. The existing options were either Electron
-apps or web frontends that break every other week.
-Stream Tube is a single native app: the UI is drawn on the GPU with
-[GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui), and video
-goes through libmpv, so it starts fast and scrolls smoothly even with big feeds.
+1. Tải [`StreamTube-iOS-unsigned.ipa`](https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-iOS-unsigned.ipa).
+2. Trên máy tính Windows (hoặc Mac), cài **Sideloadly** hoặc **AltStore**.
+3. Kết nối iPhone/iPad với máy tính, kéo file IPA vào Sideloadly, nhập **Apple ID** của bạn rồi bấm **Start** để ký và cài.
+4. Trên thiết bị: **Cài đặt → Cài đặt chung → VPN & Quản lý thiết bị** → tin cậy chứng chỉ Apple ID của bạn.
+5. Với Apple ID miễn phí, ứng dụng cần được ký lại sau mỗi **7 ngày** (AltStore/Sideloadly có thể tự động gia hạn); Apple Developer Program cho phép ký lâu dài và đưa lên TestFlight/App Store.
 
-## What it does
+### Cài Stream Tube lên Mac
 
-**No ads, anywhere**
-- No pre-roll, mid-roll or overlay ads: the app plays the video stream directly, so YouTube's ads are never loaded
-- No promoted videos, banners or sponsored cards in Home, search or Shorts
-- Sponsor reads inside videos are skipped too, with SponsorBlock (below)
-- Nothing to install or keep updated: it isn't an ad blocker that YouTube can break; ads simply aren't part of how the app plays video
+1. Tải [`StreamTube-macOS.zip`](https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-macOS.zip) và giải nén để có `StreamTube.app`.
+2. Chuyển `StreamTube.app` vào thư mục **Applications** rồi mở.
+3. Nếu macOS chặn ứng dụng tải từ Internet (app ký ad-hoc, chưa notarize), bấm chuột phải vào app → **Open**, hoặc chạy:
 
-**Watching**
-- Home, Shorts, Subscriptions, Explore categories, channels (including their courses and shows), and playlists
-- Search with filters, suggestions, recent searches and more results as you scroll
-- A personal Home without an account: "For you" recommends videos related to what you've watched and searched in the app, mixed with new uploads from your subscriptions. Signed in, Home is your own YouTube Home feed
-- A *Recently uploaded* chip on Home, like youtube.com's: videos from your Home feed and subscriptions uploaded in the last two weeks, newest first
-- Hover a video title in a grid or list to read the full title
-- Ctrl+click a link, or middle-click a video or a sidebar item, to open it in a background tab. A video's menu also has *Open in new tab*. Switch with Ctrl+Tab, Ctrl+1…9 or a click. Ctrl+T or the + button in the top bar opens a new tab. Ctrl+W or a middle click on the tab closes it.
-- Back and Forward buttons in the top bar, and your mouse's back and forward buttons work too
-- Videos made for kids (YouTube Kids) play and download like any other video
-- Old video annotations are back: notes, speech bubbles and clickable links from YouTube's annotation archive, drawn over the video where they used to be (turn them off in *Settings → Premium features* or from the player's gear menu)
-- Arabic, Hebrew and other right-to-left text is shown in the right order
-- Shorts follow your account's recommendations when you're signed in, or start from the Shorts you watched last
-- Download the current Short from the vertical player's download button
-- libmpv player with hardware decoding, codec preference (AV1, VP9 or H.264), 360p up to 4K, enhanced bitrate, speed control with a slider (remembered per channel or across videos if you want), captions you can style (font, colour, opacity, background and edge, with a live preview), chapters and seek-bar preview thumbnails
-- A chapters panel beside the player, like youtube.com: click the chapter name in the player bar (or *View all* under the description) to list every chapter with its thumbnail, follow the one playing, and jump to any of them
-- Timestamps in descriptions and comments seek the video and bring the player back into view
-- Resumes where you left off, remembers your last quality, autoplays the next video or loops, and plays whole playlists as a queue
-- Turn on *Original video titles* in Settings to show the creator's title when opening a video.
-- Hover over the video to step through available resolutions or adjust playback speed in 0.5× increments. Click the speed to reset it to 1×.
-- The picture-in-picture button opens the draggable in-app miniplayer or a floating window above other apps. Choose the mode in *Settings → Player*. Theater mode and fullscreen are also available, and the app remembers your theater setting.
-- Keeps playing when minimized, or pauses and resumes when you come back. On Windows, active video playback keeps the display awake.
-- Windows media controls can pause playback, resume it and move through the video queue.
-- Music: signed in, *Explore → Music* shows YouTube's music picks for your account, and each song plays on as its mix. Music mode, offered when a mix starts or from the player's note button, works like YouTube Music: a player bar along the bottom of every page and a *Now playing* view with the cover art or the video beside what plays next. The player bar has a volume slider, and the mouse wheel over the bar changes the volume.
-- On Windows, *Settings → General → Minimize to tray* keeps Stream Tube in the notification area when you minimize or close the window. Use the tray icon to reopen or quit the app.
-- Start *Cast over LAN* in Settings and open the temporary link on a phone on the same trusted network. If the desktop has more than one local address, choose the one on your phone's network. Paste a YouTube video link to play it on the desktop.
-- Turn on *Independent tab playback* and restart Stream Tube to play up to three tabs at once. Each tab keeps its own queue. Background tabs play audio, and a tab with a floating picture-in-picture window keeps showing video there.
-- Live streams with live chat (Top chat or every message), and chatting when signed in
-- Shorts in a vertical player that moves to the next one by itself, or open them in the regular player. Shorts comments work like a video's: replies open as threads, and you can like, reply and post comments there too
-- Hold Space or press and hold the main video to play at 2x
-- Press `+` / `-` or `>` / `<` to move to the next or previous 0.25x playback speed step
-- Hover previews: rest the pointer on a thumbnail and it plays inside it, muted, with a seek bar to skip around
-- Most replayed graph with "jump ahead", ambient glow around the player (on or off from the player's gear menu), force original audio instead of auto-dubbing
-- Aspect ratio controls for ultrawide screens, like the Ultrawidify extension: *Auto* finds a film's black bars and crops them away so it fills a 21:9 or 32:9 monitor, or pick 21:9, 18:9 or 32:9, *Zoom to fill* or *Stretch*. Choose it from the player's gear menu or *Settings → Player*, or press *Z* to cycle
-- A screenshot button in the player bar
-- Step one frame at a time with `,` or `.` while paused, or with Previous frame and Next frame in the player's right-click menu
-- Comments sorted by Top, Timed or Newest. *Timed* works like youtube.com: comments that mention a moment of the video appear as playback reaches it
-- Comments show animated GIFs, stickers and channel emojis, and replies are drawn as threads, with answers to a reply nested under it. Long comments and channel descriptions are shortened with *Read more* / *Show more*
-- Post comments and replies, and like comments, under videos and in Shorts. This uses a connected browser session: the *Connect to post comments* button in the comments sets one up
-- Keyboard shortcuts for playback, seek, volume, captions, fullscreen, theater, picture-in-picture and the queue. Z changes the aspect ratio and Ctrl+←/→ changes chapters. Playback letter keys also work with the Russian layout.
-- Shortcuts show what they did inside the video, like on youtube.com: a play or pause icon, the seconds skipped, the volume or the new playback speed
-- "Open in external player" with no setup: it uses VLC or mpv if one is installed, otherwise your default video player, and continues from where you were
-- Right-click the video for loop, copy link (optionally at the current time), screenshot and **Stats for nerds**: resolution, codecs, dropped frames, hardware decoding, bitrate, buffer health and connection speed, updated live (also *Shift+I*)
+   ```sh
+   xattr -dr com.apple.quarantine /Applications/StreamTube.app
+   ```
 
-**Saves data**
-- Audio only mode fetches just the audio stream, so podcasts, music and talks use a fraction of the data
-- Pick a lower default quality, and turn off hover previews or seek-bar thumbnails if you're on a metered connection
+### Tự build không cần máy Mac
 
-**Premium features, free**
-- No ads, background play, picture-in-picture, downloads, jump ahead and enhanced bitrate all work without YouTube Premium and without signing in
+Bạn không cần sở hữu máy Mac để biên dịch hoặc chạy kiểm thử. Workflow **Apple** (`.github/workflows/apple.yml`) chạy miễn phí trên GitHub Actions với runner `macos-15-intel`:
 
-**Less noise**
-- SponsorBlock with per-category behaviour: skip automatically, ask, only mark it on the seek bar, or ignore. Segments show on the seek bar in their category's colour, and hovering the seek bar names the segment under the pointer
-- Use your own SponsorBlock private ID and see your contribution stats (segments, skips by others, time saved)
-- DeArrow titles and thumbnails, so you see what a video is actually about
-- Return YouTube Dislike counts
-- Hide Shorts, live streams, premieres, members-only videos, watched videos, comments, related videos, description, chapters, channel avatars, view counts and Explore
-- Block channels or keywords from every feed, and bring over the channels you blocked in FreeTube (*Settings → Content filters*)
+1. Vào tab **Actions** → chọn workflow **Apple** → **Run workflow** (hoặc push thay đổi trong `Apple/` lên `main`).
+2. Hai job chạy song song:
+   - **macOS build and tests**: build app, xác minh chữ ký ad-hoc, đóng gói `StreamTube-macOS.zip`, chạy `StreamTube-macOSTests`.
+   - **iOS build and tests**: build app cho Simulator, build bản Release cho thiết bị và đóng gói IPA chưa ký, rồi chạy `StreamTubeTests` trên Simulator.
+3. Tải các artifact ở cuối trang chạy: `StreamTube-macOS`, `StreamTube-iOS-Simulator`, `StreamTube-iOS-unsigned`.
+4. Có thể chọn runner (`macos-15-intel`, `macos-15`, `macos-26`) khi bấm **Run workflow**. Lưu ý GitHub có thể xếp hàng lâu hơn vào giờ cao điểm.
 
-**Your data stays yours**
-- Subscriptions can live locally. The feed is built by fetching each channel directly, no account needed
-- Sign in with your Google account to get your own Home feed, subscriptions, playlists, likes and subscribe button. Stream Tube opens youtube.com/activate in your default browser with the sign-in code already filled in, so you only pick your account and allow access. Stream Tube imports your YouTube watch history and recent searches automatically after sign-in
-- **Local Favorites need no sign-in.** Open a video’s menu, choose **Save to playlist…**, then select **Favorites**. Open **Library → Favorites** to see the videos saved on this device.
-- **YouTube playlists are separate.** Sign in to open your account’s Watch later, Liked videos and any account Favorites playlist from the sidebar. Saving a local favorite does not add it to YouTube.
-- Signed in, a video that asks to confirm you're not a bot, or an age-restricted one, plays through YouTube's TV client as your account. Other videos start through the faster default client, and your views still reach the account. The JavaScript puzzles in YouTube's stream URLs are solved with the scripts from [yt-dlp/ejs](https://github.com/yt-dlp/ejs) in a built-in QuickJS engine, or in [Deno](https://deno.com) or [Node.js](https://nodejs.org) when one is installed, which is a few times faster
-- Videos you watch in Stream Tube and the positions you stop at go back to your YouTube account through the same sign-in, so other devices resume where you left off. If you prefer, connect a browser session instead under *Settings → General → YouTube watch history*: sign in with a fresh browser profile (Chrome, Edge, Brave or Chromium) that is deleted afterwards, or load a `cookies.txt` file
-- Your YouTube watch history refreshes in the background and when you return to Stream Tube
-- History, watch later, favourites and playlists are stored in a local SQLite database, and you can pause or clear history at any time
-- Import from YouTube Takeout, NewPipe, FreeTube or OPML. Export to NewPipe JSON, YouTube CSV, OPML or a full backup
+Lần build gần nhất (workflow run [#51812947237](https://github.com/minhvuong097/Stream-Tube/actions/runs/51812947237)) đã pass toàn bộ build và kiểm thử trên cả macOS và iOS Simulator; sản phẩm được đính kèm trong [release `apple-build-2026-12-25`](https://github.com/minhvuong097/Stream-Tube/releases/tag/apple-build-2026-12-25).
 
-**Downloads**
-- Download video or audio in any quality through yt-dlp, with SponsorBlock chapters, from a download manager with progress
-- Pick *MP4 (H.264 + AAC, 1080p)* in the Download menu, or as the default in *Settings → Downloads*, for files that TVs and older players can open
-- Save a transcript as plain text (.txt) or timestamped subtitles (.srt) from the Download menu. A single caption track downloads immediately. If several tracks are available, choose the language; automatically generated tracks are labeled in the picker.
-- Without yt-dlp it falls back to the built-in downloader (360p/720p or audio)
-- yt-dlp and FFmpeg can be fetched from inside the app, on Windows and Linux (*Settings → Downloads*), with a progress bar, so nothing has to be installed by hand
+Chi tiết đầy đủ về mã nguồn, kiến trúc, kiểm thử và giới hạn: [`Apple/README.md`](Apple/README.md).
 
-**Open from the browser**
-- The [Stream Tube userscript](userscript/stream-tube.user.js) adds an *Open in Stream Tube* button to youtube.com (or press Alt+S). The video continues in the app from where you were. Install it with Tampermonkey or Violentmonkey; it can also send every video to the app by itself
-- `streamtube://open?url=<YouTube link>` links open the app, which is set up when you install it (or the first time the portable build runs)
+## Stream Tube cho Android
 
-**Network**
-- A proxy setting (HTTP or SOCKS) that covers browsing, playback, thumbnails, downloads and sign-in
-- On Linux, a choice of Wayland or X11, with an automatic switch to X11 if a Wayland window never shows up (ChromeOS)
-- IPv4-only mode applies to new requests as soon as you change it. You can also choose a playback client (TV, visionOS, Android VR or yt-dlp).
+Thư mục `Android/StreamTube-Android/` chứa ứng dụng Android gốc (phiên bản `1.2.4`, Android 8.0+ / API 26+), viết bằng **Kotlin**, **Jetpack Compose (Material 3 + Material You)**, **Media3 (ExoPlayer)**, **Room** và **NewPipeExtractor**.
 
-**Looks the way you like**
-- Dark, light or follow Windows
-- Seven accent colours used across the app, and the app icon changes colour to match, on the taskbar and on your desktop shortcuts too
-- Interface scaling, density, thumbnail corner style, grid columns, start page, language and region
-- English, Arabic, Azerbaijani, French, German, Japanese, Kazakh, Russian, Spanish (Latin America), Turkish, Ukrainian, Vietnamese, Simplified Chinese and Traditional Chinese in *Settings → General → App language*. YouTube has a separate language setting.
-- Smooth page, dialog and menu transitions, and mouse-wheel scrolling that glides instead of jumping
-- Scrollbars you can drag (shown on hover, or always), and pages scroll from the keyboard too: Page Up/Down, Home/End, the arrow keys and Space
-- Optional middle-click autoscroll in Settings → General. Hold the middle button while moving the pointer and release to stop, or middle-click to start and click again to stop.
-- Fits narrow windows like youtube.com: the sidebar shrinks to icons and then opens as a slide-over menu, and Home's category chips scroll sideways with arrow buttons. The sidebar remembers whether you left it open
+<p align="center">
+  <img src="docs/screenshots/android.png" alt="Stream Tube Android — Trình phát" width="260" />
+  <img src="docs/screenshots/android-comments.png" alt="Stream Tube Android — Bình luận" width="260" />
+  <img src="docs/screenshots/android-channel.png" alt="Stream Tube Android — Kênh & Mini-Player" width="260" />
+</p>
 
-**Keeps itself up to date**
-- Checks for new releases at startup and installs them in one click, and can update yt-dlp for you. Every download is checked against its SHA-256 before it is used
+- **Trang chủ theo sở thích**: đề xuất từ nội dung bạn xem/tìm kiếm và tài khoản Google (khi đăng nhập), kéo để làm mới, tải thêm khi cuộn.
+- **Live chat**: đọc chat nổi bật hoặc mọi tin nhắn và trò chuyện khi đã đăng nhập.
+- **Trình phát như YouTube**: tự động phát, phụ đề, thẻ màn hình kết thúc, đếm ngược "Tiếp theo", thích/không thích/bình luận/lưu/chia sẻ, chương và bình luận cạnh video, vuốt lên để xem thêm video.
+- **Đồng bộ tài khoản**: đăng nhập để lấy đăng ký, lịch sử xem và lịch sử tìm kiếm; kéo xuống ở tab **Bạn** để đồng bộ lại.
+- **Không quảng cáo**: luồng DASH/HLS/progressive đến 4K, chọn codec (AV1, VP9, H.264), chỉ âm thanh, tốc độ phát, chương, ảnh xem trước, phụ đề tùy chỉnh, mini-player, PiP và điều khiển trên màn hình khóa.
+- **Shorts**: trình phát dọc riêng, giữ để phát 2x, kéo lên để xem bình luận, tự chuyển bài.
+- **Cộng đồng & ngoại tuyến**: SponsorBlock đầy đủ theo từng loại, Return YouTube Dislike, DeArrow, tải nền MP4/M4A bằng WorkManager.
+- **Riêng tư & cập nhật**: chỉ HTTPS, proxy IPv4-only / HTTP / SOCKS5, token lưu bằng Android Keystore, tự cập nhật APK qua GitHub Releases có kiểm tra SHA-256.
 
-## Screenshots
+Tải APK: [`StreamTube-Android-1.2.4.apk`](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/tag/android-v1.2.4).
+
+## Ảnh chụp màn hình
 
 <table>
   <tr>
-    <td><img src="docs/screenshots/live.png" alt="Live stream with live chat"></td>
-    <td><img src="docs/screenshots/search.png" alt="Search results"></td>
+    <td><img src="docs/screenshots/live.png" alt="Live stream với live chat"></td>
+    <td><img src="docs/screenshots/search.png" alt="Kết quả tìm kiếm"></td>
   </tr>
   <tr>
-    <td align="center">Live streams with chat</td>
-    <td align="center">Search</td>
+    <td align="center">Live stream với live chat</td>
+    <td align="center">Tìm kiếm</td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/settings.png" alt="General settings"></td>
-    <td><img src="docs/screenshots/sponsorblock.png" alt="SponsorBlock settings"></td>
+    <td><img src="docs/screenshots/settings.png" alt="Cài đặt chung"></td>
+    <td><img src="docs/screenshots/sponsorblock.png" alt="Cài đặt SponsorBlock"></td>
   </tr>
   <tr>
-    <td align="center">Settings</td>
-    <td align="center">SponsorBlock and DeArrow</td>
+    <td align="center">Cài đặt</td>
+    <td align="center">SponsorBlock và DeArrow</td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><img src="docs/screenshots/stats.png" alt="Stats for nerds" width="60%"><br>Stats for nerds</td>
+    <td colspan="2" align="center"><img src="docs/screenshots/stats.png" alt="Thống kê cho người tò mò" width="60%"><br>Thống kê cho người tò mò (Stats for nerds)</td>
   </tr>
 </table>
 
-## Install
+## Build từ mã nguồn
 
-Get the latest build from the [Releases page](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases).
-If something doesn't work, please [open an issue](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/issues).
+### Ứng dụng máy tính (Rust + GPUI)
 
-**Android 8.0 or newer**: download `StreamTube-Android-<version>.apk` from the
-[latest Android release](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/tag/android-v1.2.4)
-and open it on your phone (allow installing from your browser or file manager when asked).
-The app updates itself after that. See [Stream Tube for Android](#stream-tube-for-android).
+Yêu cầu:
 
-**Windows 10/11 (64-bit)**: run `StreamTube-<version>-setup.exe`. It installs for
-your user only, so no administrator prompt, and the app updates itself when a new
-release comes out (*Settings → About*).
-To run it without installing, choose *Extract All* on
-`StreamTube-<version>-windows-x64.zip`, then open `streamtube.exe` in the extracted
-folder with `libmpv-2.dll` beside it. It doesn't need the Visual C++ runtime.
-After you extract a build with portable update support, use *Settings → About*
-for future updates. Stream Tube replaces the app files in that folder and
-restarts with the same settings and history.
-To keep settings, history and subscriptions in that folder too (for a USB drive,
-or moving between computers), put an empty `portable.txt` next to `streamtube.exe`:
-everything is then stored in a `Data` folder beside it instead of `%APPDATA%`.
-Older PCs whose graphics driver has no Vulkan support (for example Intel HD 4000)
-work too: the app carries its own Vulkan loader for libmpv and uses it only when
-Windows doesn't have one.
-
-**Debian, Ubuntu, Mint**: install the `.deb`. This also installs libmpv:
+- **Rust 1.92 trở lên** ([rustup.rs](https://rustup.rs)).
+- **libmpv** — tải `mpv-dev-x86_64` từ [bản build của shinchiro](https://github.com/shinchiro/mpv-winbuild-cmake/releases) và đặt `libmpv-2.dll` vào `third_party/mpv/` (không nằm trong repo vì dung lượng hơn 100 MB).
+- **yt-dlp** (khuyến nghị, tùy chọn) — có trong `PATH` hoặc trỏ tới trong *Cài đặt → Backend & mạng*; dùng để tải xuống và dự phòng khi bộ trích xuất tích hợp không lấy được luồng.
 
 ```sh
-sudo apt install ./streamtube_1.2.0_amd64.deb
-```
-
-**Fedora, openSUSE**: install the `.rpm`:
-
-```sh
-sudo dnf install ./streamtube-1.2.0.x86_64.rpm
-```
-
-**Any Linux (x86_64), nothing to install**: download the AppImage, make it executable
-and run it. libmpv is inside, so video plays without installing anything else:
-
-```sh
-chmod +x StreamTube-1.2.0-x86_64.AppImage
-./StreamTube-1.2.0-x86_64.AppImage
-```
-
-**Other Linux (x86_64), installed for your user**: unpack `StreamTube-<version>-linux-x86_64.tar.gz` and run
-`./install.sh`. It puts the app in `~/.local/bin` and adds a menu entry.
-Video plays through libmpv, so install it if you don't have it:
-
-```sh
-sudo apt install libmpv2      # Debian 12+, Ubuntu 24.04+ (Ubuntu 22.04: libmpv1)
-sudo dnf install mpv-libs     # Fedora
-sudo pacman -S mpv            # Arch
-```
-
-**macOS (Apple Silicon), unofficial.** Releases may include a
-`StreamTube-<version>-macos-arm64-UNOFFICIAL.zip`. It is built from the
-[`community/macos-apple-silicon`](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/tree/community/macos-apple-silicon)
-branch, contributed by [William Wessex](https://github.com/wwessex). I don't have a
-Mac, so keeping that branch up to date and packaging it is done with the help of AI.
-It is **not tested on a real Mac by the maintainer** and isn't supported: use it at
-your own risk.
-It needs `brew install mpv`, and since it isn't notarised, macOS will warn before
-opening it.
-
-Downloads above 360p need yt-dlp and FFmpeg. The app offers to fetch both the first
-time you need them, on Windows and Linux, or get them any time from *Settings → Downloads*.
-You can also install them with your package manager instead.
-
-### Verifying a download
-
-Every file on a release is built by the public [Release workflow](.github/workflows/release.yml)
-on GitHub's runners. Each release lists the files' SHA-256 checksums in `SHA256SUMS.txt`,
-and each file has a signed build provenance attestation that ties it to the workflow
-run that built it. With the [GitHub CLI](https://cli.github.com):
-
-```sh
-gh attestation verify StreamTube-1.2.0-setup.exe --repo Avaneesh-Inamdar/Stream-Tube-Desktop
-```
-
-Check a download against those before running it. The in-app updater also checks
-the installer's SHA-256 before running it.
-
-## Stream Tube for Android
-
-The `Android/StreamTube-Android/` directory contains the native Android app (version `1.2.4`, Android 8.0+ / API 26+), built with **Kotlin**, **Jetpack Compose (Material 3 + Material You)**, **Media3 (ExoPlayer)**, **Room**, and **NewPipeExtractor**. Download the signed **`StreamTube-Android-1.2.4.apk`** from the [Releases](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases) page.
-
-<p align="center">
-  <img src="docs/screenshots/android.png" alt="Stream Tube Android — Watch Player" width="260" />
-  <img src="docs/screenshots/android-comments.png" alt="Stream Tube Android — Comments" width="260" />
-  <img src="docs/screenshots/android-channel.png" alt="Stream Tube Android — Channel & Mini-Player" width="260" />
-</p>
-
-**Android features**
-- **A Home that follows you**: built from what you watch and search for (in the app and, when signed in, on your Google account), mixed with your account's own recommendations and new uploads from your subscriptions. Pull to refresh for a fresh pick, and it keeps loading as you scroll
-- **Live chat**: read a stream's Top chat or every message as it arrives, and chat when signed in
-- **A player like YouTube's**: autoplay switch and captions button at the top, end screen cards, an "Up next" countdown, like / dislike / comments / save / share under the fullscreen seek bar, chapters and comments beside the video, and swipe up in fullscreen for more videos
-- **Account sync**: signing in brings in your subscriptions, watch history and search history; pull down on the **You** tab to sync again
-- **Navigation like YouTube's**: tap the current tab to jump to the top (again to refresh), tap it from a sub-page to go back to its main page; swipe the comments, description, chapters and queue panels down to close them
-- **Ad-free playback**: DASH/HLS/progressive streams up to 4K, codec selection (AV1, VP9, H.264), audio-only mode, playback speed (with per-channel memory), chapters, seek-bar preview thumbnails, customizable captions, and `FLAG_KEEP_SCREEN_ON` during video, mini-player, and PiP playback
-- **Smooth mini-player, PiP & background controls**: draggable YouTube-style mini-player, Picture-in-Picture with source-rect transitions, lock-screen / system-tray `MediaSessionService` controls, and automatic video-track suspension in the background to save battery
-- **Gestures**: double-tap to seek, press-and-hold for 2x speed, swipe for brightness/volume, and swipe down to exit fullscreen
-- **Shorts**: dedicated vertical Shorts player with interactive seekbar, hold-for-2x speed, half-to-full comments sheet, clickable channel navigation, and auto-advance
-- **Comments**: sort by **Top**, **Timed**, or **Newest**, expandable reply threads, and a **Reply** option in the comment menu
-- **SponsorBlock, Return YouTube Dislike & DeArrow**: full per-category SponsorBlock skipping, RYD dislike counts, and DeArrow community titles/thumbnails
-- **Offline downloads**: background downloads via WorkManager (MP4 or M4A audio) to app storage or `Download/Stream Tube`
-- **Your data stays local**: Room SQLite database for subscriptions, watch history, search history, and playlists; import/export via Google Takeout CSV, NewPipe JSON, FreeTube, OPML, or full JSON backup
-- **Privacy, security & in-app updater**: HTTPS-only (`usesCleartextTraffic="false"` with system CA trust only), optional IPv4-only / HTTP / SOCKS5 proxy, Android Keystore-backed token storage, and an **in-app APK updater** that checks GitHub Releases on startup (or manually in *Settings → About*), verifies SHA-256 checksums, launches Android's native installer, and optionally deletes the downloaded APK afterwards
-
-## Stream Tube for Apple (macOS + iOS)
-
-The `Apple/` directory contains a separate native SwiftUI app that shares one core between **macOS 14+** and **iOS 17+**, built with AVFoundation and no third-party dependencies: Home, Shorts, search with filters, a local subscription feed (Atom/RSS), channels, playlists and library, a native AVPlayer with HLS / progressive playback, captions, SponsorBlock, DeArrow, Return YouTube Dislike, TV device-flow sign-in, offline downloads, proxy support and content filters.
-
-Prebuilt from the latest green run (workflow run [#51812947237](https://github.com/minhvuong097/Stream-Tube/actions/runs/51812947237), release [`apple-build-2026-12-25`](https://github.com/minhvuong097/Stream-Tube/releases/tag/apple-build-2026-12-25)):
-
-- **iPhone / iPad (iOS 17+, arm64)**: [`StreamTube-iOS-unsigned.ipa`](https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-iOS-unsigned.ipa) — unsigned; sign it with Sideloadly or AltStore using your own Apple ID before installing.
-- **Mac (macOS 14+, Apple Silicon)**: [`StreamTube-macOS.zip`](https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-macOS.zip) — ad-hoc signed app; unpack and open.
-- **iOS Simulator**: [`StreamTube-iOS-Simulator.zip`](https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-iOS-Simulator.zip).
-
-Vietnamese documentation: [`README.vi.md`](README.vi.md).
-
-See [`Apple/README.md`](Apple/README.md) for features, project layout, build and test commands, and limitations. You do not need a Mac to compile or test it: push the repository to GitHub and the **Apple** workflow builds both platforms on a `macos-15-intel` runner and uploads a macOS app zip, a Simulator app and an unsigned iPhone/iPad IPA as artifacts; see [Apple/README.md → Không có máy Mac?](Apple/README.md#không-có-máy-mac).
-
-## Building
-
-You need:
-
-- **Rust 1.92 or newer** (some dependencies need it). Get it from [rustup.rs](https://rustup.rs).
-- **libmpv** — download an `mpv-dev-x86_64` archive from
-  [shinchiro's mpv builds](https://github.com/shinchiro/mpv-winbuild-cmake/releases)
-  and put `libmpv-2.dll` in `third_party/mpv/`. It isn't in the repo because it's over 100 MB.
-- **yt-dlp** (optional, recommended) — on your `PATH`, or point to it in
-  *Settings → Backend & network*. It's used for downloads and as a fallback when
-  the built-in extractor can't get a stream.
-
-Then:
-
-```powershell
 git clone https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop.git
 cd Stream-Tube-Desktop
 cargo build --release
 ```
 
-The executable ends up at `target\release\streamtube.exe`. To run it somewhere
-else, copy `libmpv-2.dll` next to it.
-
-To build the installer, install [Inno Setup 6](https://jrsoftware.org/isinfo.php) and run:
+Trên Windows, file thực thi nằm ở `target\release\streamtube.exe`; sao chép `libmpv-2.dll` bên cạnh nếu chạy ở nơi khác. Để tạo bộ cài, cài [Inno Setup 6](https://jrsoftware.org/isinfo.php) rồi chạy:
 
 ```powershell
 ISCC.exe /DAppVersion=1.2.0 installer\streamtube.iss
 ```
 
-It lands in `dist\`. On Linux, install the packages listed in
-[`.github/workflows/linux.yml`](.github/workflows/linux.yml) and run `cargo build --release`.
+Trên Linux, cài các gói trong [`.github/workflows/linux.yml`](.github/workflows/linux.yml) rồi chạy `cargo build --release`.
 
-## Where things are stored
+### Ứng dụng Apple (SwiftUI)
 
-History and subscriptions go in `%APPDATA%\StreamTube\streamtube.db` on
-Windows and `~/.local/share/StreamTube/streamtube.db` on Linux. Settings (content
-filters, SponsorBlock choices and everything else) are kept in `settings.json` in the
-same folder, so they survive updates and signing out. If the database is ever
-damaged, it is rebuilt from what can still be read at the next start, and the
-damaged file is kept beside it. Set `STREAMTUBE_DATA_DIR` to keep everything
-somewhere else. On Windows, a `portable.txt` next to `streamtube.exe` keeps it all
-in a `Data` folder beside the app instead (`STREAMTUBE_DATA_DIR` wins if both are set).
-If you used the app back when it was called Ferrotube, your old data is moved
-over automatically on first launch.
+Cần macOS 14+ và Xcode 15.4+ / 16.x. Mở `Apple/StreamTube.xcodeproj`, chọn scheme `StreamTube` (iOS) hoặc `StreamTube-macOS` (macOS):
 
-## Project layout
+```sh
+open Apple/StreamTube.xcodeproj
 
-```
-src/
-  api/       Innertube client, stream extraction, sign-in, SponsorBlock/DeArrow/RYD
-  player/    libmpv binding, playback controller, player UI, local stream proxy
-  ui/        app shell, pages (home, watch, shorts, settings, ...), cards, PiP window
-  i18n/      interface translations, one JSON file per language in locales/
-  feed.rs    local subscription feed
-  import.rs  Takeout / NewPipe / FreeTube / OPML import
-  store.rs   SQLite storage
+# Build macOS
+xcodebuild -project Apple/StreamTube.xcodeproj -scheme StreamTube-macOS \
+  -configuration Debug -destination 'platform=macOS' build
+
+# Build iOS cho Simulator
+xcodebuild -project Apple/StreamTube.xcodeproj -scheme StreamTube \
+  -configuration Debug -destination 'generic/platform=iOS Simulator' build
 ```
 
-## Known issues
+Khi thêm hoặc xóa tệp Swift, sinh lại project Xcode (chỉ cần Node.js):
 
-- YouTube sometimes answers with "Sign in to confirm you're not a bot". Signing in
-  inside the app avoids it; otherwise updating yt-dlp usually fixes it.
-- Windows is the main platform, and the Linux build is less tested. There's no official macOS build of the Rust/GPUI app, only the unofficial one under [Install](#install). The native SwiftUI app for macOS and iOS lives in [Apple/](Apple/README.md).
+```sh
+node Apple/scripts/generate_xcodeproj.mjs          # ghi lại project
+node Apple/scripts/generate_xcodeproj.mjs --check  # kiểm tra project không lệch
+```
 
-## Contributing
+Xem thêm [`Apple/README.md`](Apple/README.md) để biết lệnh test, cấu trúc thư mục và giới hạn.
 
-Pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to build,
-what makes a PR easy to merge, and what won't be accepted.
+### Ứng dụng Android
 
-## Credits
+Mã nguồn và hướng dẫn build nằm trong `Android/StreamTube-Android/` (Gradle + Android SDK). APK chính thức được phát hành qua GitHub Releases.
 
-Stream Tube leans on a lot of other people's work:
-[mpv](https://mpv.io), [yt-dlp](https://github.com/yt-dlp/yt-dlp),
-[SponsorBlock](https://sponsor.ajay.app), [DeArrow](https://dearrow.ajay.app),
-[Return YouTube Dislike](https://returnyoutubedislike.com),
-[GPUI](https://www.gpui.rs), [FFmpeg](https://ffmpeg.org) and the annotation archive saved by
-[Archive Team](https://wiki.archiveteam.org/index.php/YouTube/Annotations).
+## Nơi lưu dữ liệu
 
-Thanks also to everyone who has sent fixes and features; each release's notes name
-who did what, and the full list is on the [contributors page](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/graphs/contributors).
+- **Windows**: `%APPDATA%\StreamTube\streamtube.db` (lịch sử, đăng ký) và `settings.json` (cài đặt, bộ lọc, SponsorBlock).
+- **Linux**: `~/.local/share/StreamTube/`.
+- Đặt biến môi trường `STREAMTUBE_DATA_DIR` để lưu dữ liệu ở nơi khác. Trên Windows, tạo tệp `portable.txt` cạnh `streamtube.exe` để lưu mọi thứ vào thư mục `Data` bên cạnh ứng dụng.
+- **Apple**: cài đặt, thư viện và danh sách tải lưu dạng JSON trong `Application Support/StreamTube`; token đăng nhập lưu trong **Keychain** (service `com.streamtube.apple`).
+- **Android**: cơ sở dữ liệu Room SQLite và bộ nhớ ứng dụng; token lưu bằng Android Keystore.
 
-It's an independent project and isn't affiliated with or endorsed by YouTube or Google.
+## Cấu trúc dự án
 
-## License
+```
+src/            Ứng dụng máy tính (Rust + GPUI + libmpv)
+  api/          Innertube, trích xuất luồng, đăng nhập, SponsorBlock/DeArrow/RYD
+  player/       Giao kết libmpv, điều khiển phát, giao diện player, proxy luồng cục bộ
+  ui/           Vỏ ứng dụng, trang (home, watch, shorts, settings…), thẻ, cửa sổ PiP
+  i18n/         Bản dịch giao diện (locales/)
+  feed.rs       Nguồn cấp đăng ký cục bộ
+  import.rs     Nhập Takeout / NewPipe / FreeTube / OPML
+  store.rs      Lưu trữ SQLite
+Android/        Ứng dụng Android (Kotlin + Jetpack Compose + Media3)
+Apple/          Ứng dụng Apple dùng chung cho macOS + iOS (SwiftUI + AVFoundation)
+  StreamTube/   App, Core (Models, Networking, Playback, Account, Download, Storage, Utilities), UI, Resources
+  StreamTubeTests/  XCTest (8 tệp)
+  scripts/      Sinh project Xcode và AppIcon
+.github/workflows/  CI cho Windows, Linux, Android và Apple (apple.yml)
+```
+
+## Kiểm thử
+
+- **Apple**: `Apple/StreamTubeTests/` gồm 8 bộ XCTest dùng chung cho macOS và iOS (phân tích JSON, bộ lọc tìm kiếm, HLS playlist, thu thập mục, WebVTT, phân tích liên kết, lưu cài đặt, dịch vụ cộng đồng). Workflow **Apple** tự động build và chạy test trên cả macOS lẫn iOS Simulator.
+- **Desktop / Android**: kiểm tra bằng `cargo test` và Gradle tương ứng; xem log các workflow trong `.github/workflows/`.
+
+## Vấn đề đã biết
+
+- YouTube đôi khi yêu cầu "Sign in to confirm you're not a bot". Hãy đăng nhập trong ứng dụng; nếu vẫn gặp, cập nhật `yt-dlp` thường khắc phục được.
+- Windows là nền tảng chính của bản desktop Rust/GPUI; bản Linux ít được thử nghiệm hơn.
+- Ứng dụng Apple phụ thuộc vào phản hồi InnerTube; YouTube có thể thay đổi API hoặc yêu cầu xác minh.
+- Bản macOS/Apple ký ad-hoc có thể không lưu được token Keychain cho tới khi ký bằng Apple Developer Team của bạn (các tính năng còn lại vẫn chạy).
+- IPA iOS chưa được ký; cần ký bằng Apple ID cá nhân hoặc chứng chỉ Developer trước khi cài lên thiết bị thật.
+
+## Đóng góp
+
+Pull request luôn được chào đón. Xem [`CONTRIBUTING.md`](CONTRIBUTING.md) để biết cách build, tiêu chí một PR dễ được duyệt và những gì sẽ không được chấp nhận.
+
+## Ghi công
+
+Stream Tube được xây dựng dựa trên công sức của nhiều dự án mã nguồn mở:
+[mpv](https://mpv.io), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [SponsorBlock](https://sponsor.ajay.app), [DeArrow](https://dearrow.ajay.app), [Return YouTube Dislike](https://returnyoutubedislike.com), [GPUI](https://www.gpui.rs), [FFmpeg](https://ffmpeg.org) và kho lưu trữ chú thích video do [Archive Team](https://wiki.archiveteam.org/index.php/YouTube/Annotations) lưu giữ.
+
+Cảm ơn tất cả mọi người đã đóng góp sửa lỗi và tính năng. Đây là dự án độc lập, không liên kết hay được YouTube hoặc Google bảo trợ.
+
+## Giấy phép
 
 [MIT](LICENSE)
+
+---
+
+> Tài liệu gốc bằng tiếng Anh (lưu trữ): [README.en.md](README.en.md).
