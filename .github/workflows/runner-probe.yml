@@ -1,0 +1,17 @@
+name: Runner probe
+
+on: workflow_dispatch
+
+jobs:
+  macos-26:
+    runs-on: macos-26
+    steps:
+      - run: uname -m; sw_vers; xcodebuild -version
+  macos-15-intel:
+    runs-on: macos-15-intel
+    steps:
+      - run: uname -m; sw_vers; xcodebuild -version
+  macos-15:
+    runs-on: macos-15
+    steps:
+      - run: uname -m; sw_vers; xcodebuild -version
