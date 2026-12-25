@@ -1,0 +1,158 @@
+name: Apple
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["main", "master"]
+    paths:
+      - "Apple/**"
+      - ".github/workflows/apple.yml"
+  pull_request:
+    paths:
+      - "Apple/**"
+      - ".github/workflows/apple.yml"
+
+concurrency:
+  group: apple-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  macos:
+    name: macOS build and tests
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Verify the Xcode project is up to date
+        run: node Apple/scripts/generate_xcodeproj.mjs --check
+
+      # The macOS targets are signed ad-hoc ("Sign to Run Locally"), so this
+      # works without an Apple Developer account or any repository secrets.
+      - name: Build macOS app
+        run: >-
+          xcodebuild -quiet
+          -project Apple/StreamTube.xcodeproj
+          -scheme StreamTube-macOS
+          -configuration Debug
+          -destination 'platform=macOS'
+          -derivedDataPath build/macos
+          build
+
+      - name: Verify signature and package macOS app
+        run: |
+          APP="build/macos/Build/Products/Debug/StreamTube.app"
+          codesign --verify --deep --strict --verbose=2 "$APP"
+          mkdir -p artifacts
+          ditto -c -k --sequesterRsrc --keepParent "$APP" artifacts/StreamTube-macOS.zip
+          ls -lh artifacts/StreamTube-macOS.zip
+
+      - name: Upload macOS app
+        uses: actions/upload-artifact@v4
+        with:
+          name: StreamTube-macOS
+          path: artifacts/StreamTube-macOS.zip
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Test macOS app
+        run: >-
+          xcodebuild -quiet
+          -project Apple/StreamTube.xcodeproj
+          -scheme StreamTube-macOS
+          -configuration Debug
+          -destination 'platform=macOS'
+          -derivedDataPath build/macos
+          test
+
+  ios:
+    name: iOS build and tests
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Verify the Xcode project is up to date
+        run: node Apple/scripts/generate_xcodeproj.mjs --check
+
+      - name: Build iOS app for Simulator
+        run: >-
+          xcodebuild -quiet
+          -project Apple/StreamTube.xcodeproj
+          -scheme StreamTube
+          -configuration Debug
+          -destination 'generic/platform=iOS Simulator'
+          -derivedDataPath build/ios-sim
+          CODE_SIGNING_ALLOWED=NO
+          build
+
+      - name: Package Simulator app
+        run: |
+          APP="build/ios-sim/Build/Products/Debug-iphonesimulator/StreamTube.app"
+          test -d "$APP"
+          mkdir -p artifacts
+          ditto -c -k --sequesterRsrc --keepParent "$APP" artifacts/StreamTube-iOS-Simulator.zip
+          ls -lh artifacts/StreamTube-iOS-Simulator.zip
+
+      - name: Upload Simulator app
+        uses: actions/upload-artifact@v4
+        with:
+          name: StreamTube-iOS-Simulator
+          path: artifacts/StreamTube-iOS-Simulator.zip
+          if-no-files-found: error
+          retention-days: 14
+
+      # Unsigned device build, packaged as an IPA. Sideloading tools such as
+      # Sideloadly or AltStore can sign it with a personal Apple ID.
+      - name: Build unsigned iOS device app
+        run: >-
+          xcodebuild -quiet
+          -project Apple/StreamTube.xcodeproj
+          -scheme StreamTube
+          -configuration Release
+          -destination 'generic/platform=iOS'
+          -derivedDataPath build/ios-device
+          CODE_SIGNING_ALLOWED=NO
+          build
+
+      - name: Package unsigned IPA
+        run: |
+          APP="build/ios-device/Build/Products/Release-iphoneos/StreamTube.app"
+          test -d "$APP"
+          rm -rf build/ipa && mkdir -p build/ipa/Payload artifacts
+          cp -R "$APP" build/ipa/Payload/
+          (cd build/ipa && zip -qry ../StreamTube-iOS-unsigned.ipa Payload)
+          mv build/StreamTube-iOS-unsigned.ipa artifacts/StreamTube-iOS-unsigned.ipa
+          ls -lh artifacts/StreamTube-iOS-unsigned.ipa
+
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: StreamTube-iOS-unsigned
+          path: artifacts/StreamTube-iOS-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Test iOS app on Simulator
+        run: |
+          UDID=$(xcrun simctl list devices available | awk -F '[()]' '/iPhone/ {print $2; exit}')
+          if [ -z "$UDID" ]; then
+            echo "No available iPhone Simulator was found."
+            xcrun simctl list devices available
+            exit 1
+          fi
+          echo "Running tests on Simulator $UDID"
+          xcodebuild -quiet \
+            -project Apple/StreamTube.xcodeproj \
+            -scheme StreamTube \
+            -configuration Debug \
+            -destination "id=$UDID" \
+            -derivedDataPath build/ios-sim \
+            CODE_SIGNING_ALLOWED=NO \
+            test

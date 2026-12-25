@@ -5,15 +5,15 @@
 <h1 align="center">Stream Tube</h1>
 
 <p align="center">
-  A native YouTube client for Windows, Linux, and Android.<br>
+  A native YouTube client for Windows, Linux, Android, macOS, and iOS.<br>
   No browser, no ads, no tracking. SponsorBlock, DeArrow and Return YouTube Dislike built in.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20Android-0078D6" alt="Windows, Linux, and Android">
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20Android%20%7C%20macOS%20%7C%20iOS-0078D6" alt="Windows, Linux, Android, macOS, and iOS">
   <img src="https://img.shields.io/github/v/release/Avaneesh-Inamdar/Stream-Tube-Desktop?include_prereleases&sort=semver&label=release" alt="Latest release">
   <a href="https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases"><img src="https://img.shields.io/github/downloads/Avaneesh-Inamdar/Stream-Tube-Desktop/total?label=downloads&color=FF0033&cacheSeconds=3600" alt="Total downloads"></a>
-  <img src="https://img.shields.io/badge/built%20with-Rust%20%26%20Kotlin-B7410E" alt="Rust and Kotlin">
+  <img src="https://img.shields.io/badge/built%20with-Rust%20%26%20Kotlin%20%26%20Swift-B7410E" alt="Rust, Kotlin and Swift">
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
 </p>
 
@@ -277,6 +277,12 @@ The `Android/StreamTube-Android/` directory contains the native Android app (ver
 - **Your data stays local**: Room SQLite database for subscriptions, watch history, search history, and playlists; import/export via Google Takeout CSV, NewPipe JSON, FreeTube, OPML, or full JSON backup
 - **Privacy, security & in-app updater**: HTTPS-only (`usesCleartextTraffic="false"` with system CA trust only), optional IPv4-only / HTTP / SOCKS5 proxy, Android Keystore-backed token storage, and an **in-app APK updater** that checks GitHub Releases on startup (or manually in *Settings → About*), verifies SHA-256 checksums, launches Android's native installer, and optionally deletes the downloaded APK afterwards
 
+## Stream Tube for Apple (macOS + iOS)
+
+The `Apple/` directory contains a separate native SwiftUI app that shares one core between **macOS 14+** and **iOS 17+**, built with AVFoundation and no third-party dependencies: Home, Shorts, search with filters, a local subscription feed (Atom/RSS), channels, playlists and library, a native AVPlayer with HLS / progressive playback, captions, SponsorBlock, DeArrow, Return YouTube Dislike, TV device-flow sign-in, offline downloads, proxy support and content filters.
+
+See [`Apple/README.md`](Apple/README.md) for features, project layout, build and test commands, and limitations. You do not need a Mac to compile or test it: push the repository to GitHub and the **Apple** workflow builds both platforms on a `macos-15` runner and uploads a macOS app zip, a Simulator app and an unsigned iPhone/iPad IPA as artifacts; see [Apple/README.md → Không có máy Mac?](Apple/README.md#không-có-máy-mac).
+
 ## Building
 
 You need:
@@ -339,7 +345,7 @@ src/
 
 - YouTube sometimes answers with "Sign in to confirm you're not a bot". Signing in
   inside the app avoids it; otherwise updating yt-dlp usually fixes it.
-- Windows is the main platform, and the Linux build is less tested. There's no official macOS build, only the unofficial one under [Install](#install).
+- Windows is the main platform, and the Linux build is less tested. There's no official macOS build of the Rust/GPUI app, only the unofficial one under [Install](#install). The native SwiftUI app for macOS and iOS lives in [Apple/](Apple/README.md).
 
 ## Contributing
 

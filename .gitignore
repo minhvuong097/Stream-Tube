@@ -21,3 +21,13 @@ Android/StreamTube-Android/.gradle/
 Android/StreamTube-Android/**/build/
 Android/StreamTube-Android/local.properties
 Android/StreamTube-Android/keystore/
+
+# Apple (Xcode) build outputs and per-user project state
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.moved-aside
+Apple/build/
+

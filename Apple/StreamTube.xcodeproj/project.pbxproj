@@ -1,0 +1,992 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EC2C2206801D6D1461C2FF15 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE3F7B1E1A933FF13DBBAF0C /* RootView.swift */; };
+		7A187FF1865501F2A835A3F1 /* StreamTubeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AADF817CAAA46DF078455155 /* StreamTubeApp.swift */; };
+		C28C64BF07136B2735CBF57B /* AccountStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761D8F6532488DBFF968BFD6 /* AccountStore.swift */; };
+		E457F109A6B3B898CC6F8F33 /* DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5509311932164AE3FFAA2396 /* DownloadManager.swift */; };
+		E7866804CC11C0DEB4E9F593 /* LibraryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7C53D12D6AC906A5984D415 /* LibraryModels.swift */; };
+		65C46A1F812428CCA48D0E62 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1D573D36103575E7E48873E /* Models.swift */; };
+		1F6D1228B4390989863A33FC /* SearchFilters.swift in Sources */ = {isa = PBXBuildFile; fileRef = E04F95BDFFD622DEFF3A6D9D /* SearchFilters.swift */; };
+		FDDF5D026E24BB262804D03A /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45C14240C92BED67610807C0 /* Settings.swift */; };
+		7B3614A73A77F5F887603B3E /* CommentsParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9706FF54FF2E046F7FDCF12C /* CommentsParser.swift */; };
+		4C65C3B8E7D47F2F5FD2895A /* HTTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 198D18D577105BE6F643D0E8 /* HTTPClient.swift */; };
+		AEB2C64300E5070300635DED /* InnerTubeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89B2DECE0449FB0D5D236404 /* InnerTubeClient.swift */; };
+		95C0D85D5D29022A789FCC6F /* ItemCollector.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5D0421AA4872FE391A2E811 /* ItemCollector.swift */; };
+		95A889370BDE66C52B758AB0 /* LiveChatParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 180620467BCEB825DF9C6EC4 /* LiveChatParser.swift */; };
+		294C0ED3EFD33A96D622BA85 /* RSSClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 611959BFF02A078C2912DD85 /* RSSClient.swift */; };
+		7DB190DE419FC6979B515DA4 /* ThirdPartyServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38B37C9395829F780BBCED4B /* ThirdPartyServices.swift */; };
+		43D7115A17C8C4662E897523 /* WatchNextParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6768B684265ACCB47EE5FA6 /* WatchNextParser.swift */; };
+		F2FF1EA1FA3C80575228025C /* YouTubeAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB281F4D8C4A70945F141321 /* YouTubeAPI.swift */; };
+		83866EA54854B36605B0F0AC /* CaptionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2346EF6FEB2B6110BEB2BB /* CaptionParser.swift */; };
+		6FC6ABA5CA802BF4420E1BAC /* PlayerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBCF54E403A875D47A70C6EC /* PlayerController.swift */; };
+		4CBCB351161DDC4967331887 /* StreamResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = D88B6E87160D86BA3805F38C /* StreamResolver.swift */; };
+		3AC1BA0934C2FD735C01C75B /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AA30AC5EC93B7B0B2D3D954 /* KeychainStore.swift */; };
+		015503A97DB8252E81603FFD /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52E82DBB66B2149034F7A3FE /* LibraryStore.swift */; };
+		F33A7A5FCDFF8172CBB22835 /* HLSPlaylist.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C157D151F54DE34C44E87D1 /* HLSPlaylist.swift */; };
+		329E6545FFC5616A1DD27337 /* JSON.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBDB119D71144F81659DAF64 /* JSON.swift */; };
+		1BBE54D21EA8915C3E307336 /* LinkParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 199D39BA8931B21216EE8A63 /* LinkParser.swift */; };
+		B0980423ED6666CA7F041393 /* AccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D69B90AF3235DC9057844F10 /* AccountView.swift */; };
+		251F6A47C155D309E58F514F /* ChannelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5322B55D0D10A1CB15D8A131 /* ChannelView.swift */; };
+		262406776A96179A8CDAF387 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C6293B2D442BD5B12EB7213 /* Components.swift */; };
+		603BF22EC12461EACF70F691 /* DownloadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E3026EE0829668CD3AC2527 /* DownloadsView.swift */; };
+		503B6385B5E32FB01533C6A6 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3B86C993125F839A0028DEA /* HomeView.swift */; };
+		F357D9CB0C65CAB8A6624EE5 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EED83E5A0031A2C7C5EADADB /* LibraryView.swift */; };
+		35A0713249DC7122073BF2EE /* LocalPlaylistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8C94CA6185C5124AAE14E2D /* LocalPlaylistView.swift */; };
+		A04189F5544C39BBFCDAA13D /* Navigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5233F0718236AA607DDDCCC /* Navigation.swift */; };
+		3E5FFC7403396CA63675F33C /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 332B1AB8320E5A8E310E6378 /* PlayerView.swift */; };
+		26831B2722BB26F07AC74ECC /* PlaylistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B57BFADBC65801FB6D551852 /* PlaylistView.swift */; };
+		6D88DA8CA23C5753919F7049 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DF3CE0F4C4B96C7BC59E97B /* SearchView.swift */; };
+		3E4286D06C515FB2497DE9A4 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252FEAF06A6C1462B16F1D34 /* SettingsView.swift */; };
+		E05C79DE8F21A0D488FD127A /* ShortsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06A1844379C36421C3287603 /* ShortsView.swift */; };
+		E549DEE116F0B77DF29D9977 /* SubscriptionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A39FCF9861639216AD49D9C1 /* SubscriptionsView.swift */; };
+		DFA986780A8B596687F562BA /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E721717AC0ABC2AD2F54258 /* Theme.swift */; };
+		558D8660061E2EA43B213EBE /* WatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70327C0A6998AFA09AF64BF6 /* WatchView.swift */; };
+		662BA0387790921FC0E48AB0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CAB0A194681673EB72F9FA60 /* Assets.xcassets */; };
+		8D22D18426D4B51E7FADEA1C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0BB759901A4E7F5D459E4A78 /* PrivacyInfo.xcprivacy */; };
+		CD4AAFC204B73E71BEB25929 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE3F7B1E1A933FF13DBBAF0C /* RootView.swift */; };
+		C1ADCAE8AB715E00FDC585C5 /* StreamTubeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AADF817CAAA46DF078455155 /* StreamTubeApp.swift */; };
+		A2DA2CFE7E83F8AEE503A65D /* AccountStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761D8F6532488DBFF968BFD6 /* AccountStore.swift */; };
+		33F19B5304F77E8C6E8C6A89 /* DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5509311932164AE3FFAA2396 /* DownloadManager.swift */; };
+		70C8A4FD21AB446F2FE48AEC /* LibraryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7C53D12D6AC906A5984D415 /* LibraryModels.swift */; };
+		80BC966645D50C6F6622002C /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1D573D36103575E7E48873E /* Models.swift */; };
+		51ED9B3B314E9C4B95011EB4 /* SearchFilters.swift in Sources */ = {isa = PBXBuildFile; fileRef = E04F95BDFFD622DEFF3A6D9D /* SearchFilters.swift */; };
+		2FE63DF011B78C77EBF3DC88 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45C14240C92BED67610807C0 /* Settings.swift */; };
+		721D7F2C72A9DFD688F51066 /* CommentsParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9706FF54FF2E046F7FDCF12C /* CommentsParser.swift */; };
+		1C0BFEE1153E55E6DAE5401A /* HTTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 198D18D577105BE6F643D0E8 /* HTTPClient.swift */; };
+		581E6FD8AE95965F73B0CAD2 /* InnerTubeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89B2DECE0449FB0D5D236404 /* InnerTubeClient.swift */; };
+		584EF131D12B506762637F3F /* ItemCollector.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5D0421AA4872FE391A2E811 /* ItemCollector.swift */; };
+		0EFA9D3DE350851703147850 /* LiveChatParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 180620467BCEB825DF9C6EC4 /* LiveChatParser.swift */; };
+		B978042D4E798D1EF525279A /* RSSClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 611959BFF02A078C2912DD85 /* RSSClient.swift */; };
+		E9A9B7F3B0764222F1AF33F9 /* ThirdPartyServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38B37C9395829F780BBCED4B /* ThirdPartyServices.swift */; };
+		C3126BFDE64CF23F1A7ECF12 /* WatchNextParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6768B684265ACCB47EE5FA6 /* WatchNextParser.swift */; };
+		27F2D3BFF40B9C69373E0FF3 /* YouTubeAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB281F4D8C4A70945F141321 /* YouTubeAPI.swift */; };
+		E1515723DD4DA977761ECB98 /* CaptionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2346EF6FEB2B6110BEB2BB /* CaptionParser.swift */; };
+		674F0DBEC097FA641630BFAD /* PlayerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBCF54E403A875D47A70C6EC /* PlayerController.swift */; };
+		EB9887A410B0B28A0CEC3868 /* StreamResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = D88B6E87160D86BA3805F38C /* StreamResolver.swift */; };
+		939297BEAD9FCC5CF86586AB /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AA30AC5EC93B7B0B2D3D954 /* KeychainStore.swift */; };
+		DCD1F2BEFF6BAC2FACA7CA93 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52E82DBB66B2149034F7A3FE /* LibraryStore.swift */; };
+		F609D8E343123708AF9F384F /* HLSPlaylist.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C157D151F54DE34C44E87D1 /* HLSPlaylist.swift */; };
+		DB9F6E388D7DEF55E7234E1D /* JSON.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBDB119D71144F81659DAF64 /* JSON.swift */; };
+		6E88AD217CE0C506F6C0460A /* LinkParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 199D39BA8931B21216EE8A63 /* LinkParser.swift */; };
+		5285988B38D570B2D399EC7A /* AccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D69B90AF3235DC9057844F10 /* AccountView.swift */; };
+		333CDFD342D60A83D21E19E2 /* ChannelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5322B55D0D10A1CB15D8A131 /* ChannelView.swift */; };
+		1E3E6AC4234B266FA00836B8 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C6293B2D442BD5B12EB7213 /* Components.swift */; };
+		0CE247F0C6BF82C946266043 /* DownloadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E3026EE0829668CD3AC2527 /* DownloadsView.swift */; };
+		4553DB329175F2177052257A /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3B86C993125F839A0028DEA /* HomeView.swift */; };
+		DD40D857472355D30E2796E2 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EED83E5A0031A2C7C5EADADB /* LibraryView.swift */; };
+		3DBB80ABC2CCE04DEB980875 /* LocalPlaylistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8C94CA6185C5124AAE14E2D /* LocalPlaylistView.swift */; };
+		E26A115E1BA4C05DE6E14BA2 /* Navigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5233F0718236AA607DDDCCC /* Navigation.swift */; };
+		B4928B29C39185BDB74BB174 /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 332B1AB8320E5A8E310E6378 /* PlayerView.swift */; };
+		0E111C5E3213ECBB95991C33 /* PlaylistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B57BFADBC65801FB6D551852 /* PlaylistView.swift */; };
+		1DF827963FD06DEBF71E17EB /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DF3CE0F4C4B96C7BC59E97B /* SearchView.swift */; };
+		DA4D494C6AA94799899B3057 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252FEAF06A6C1462B16F1D34 /* SettingsView.swift */; };
+		54E1FE0F1DE07B16653B9CB5 /* ShortsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06A1844379C36421C3287603 /* ShortsView.swift */; };
+		19655F5065590EA8DD3D8F75 /* SubscriptionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A39FCF9861639216AD49D9C1 /* SubscriptionsView.swift */; };
+		E0F3C59CD667F97C2BC47735 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E721717AC0ABC2AD2F54258 /* Theme.swift */; };
+		2068B104CE8D1C278565A26C /* WatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70327C0A6998AFA09AF64BF6 /* WatchView.swift */; };
+		8F36268FF9A215FC7B5A2F4F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CAB0A194681673EB72F9FA60 /* Assets.xcassets */; };
+		5B3A9E45593C305C52E60C89 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0BB759901A4E7F5D459E4A78 /* PrivacyInfo.xcprivacy */; };
+		A21E63990558FEC80F193B23 /* CaptionParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C8D7216AF4E5FD109EB3403 /* CaptionParserTests.swift */; };
+		2E2DA8887FEC0BBCE74FE940 /* HLSPlaylistTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98C19C9929D24BD4D947261A /* HLSPlaylistTests.swift */; };
+		344F2192527959E5ABBF6904 /* ItemCollectorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED695278658FDB437F432B47 /* ItemCollectorTests.swift */; };
+		4354336A7D10FEFBF22A4AE0 /* LinkParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C345D1D2E3C5C509E780C836 /* LinkParserTests.swift */; };
+		EB489188BB78D12AFB7D5B21 /* ParsingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB652FA818D6E1B8CCA90045 /* ParsingTests.swift */; };
+		F13EFF7F469B1D4B0AA6D49F /* SearchFiltersTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6021CB5ED9B24B9119124D7A /* SearchFiltersTests.swift */; };
+		B5732496D2736DFD61BDF014 /* SettingsPersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58AEBA8D67BE4F57135A49AF /* SettingsPersistenceTests.swift */; };
+		3D7004A200CE45A581132547 /* ThirdPartyServicesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44115AB24FDDEE3D7B7182C4 /* ThirdPartyServicesTests.swift */; };
+		61FA090AEA500702B554D145 /* CaptionParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C8D7216AF4E5FD109EB3403 /* CaptionParserTests.swift */; };
+		9D1FAD40D27CB8B1A8112D9D /* HLSPlaylistTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98C19C9929D24BD4D947261A /* HLSPlaylistTests.swift */; };
+		63C32C5A8D6B73FC5D8C02FB /* ItemCollectorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED695278658FDB437F432B47 /* ItemCollectorTests.swift */; };
+		7CAC757E9943A0D7D7610DD4 /* LinkParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C345D1D2E3C5C509E780C836 /* LinkParserTests.swift */; };
+		9E9D16D9503B9EB858FF3AEF /* ParsingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB652FA818D6E1B8CCA90045 /* ParsingTests.swift */; };
+		B42570224EF35453776F45D0 /* SearchFiltersTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6021CB5ED9B24B9119124D7A /* SearchFiltersTests.swift */; };
+		4314ACBD018D513B55D1ABDA /* SettingsPersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58AEBA8D67BE4F57135A49AF /* SettingsPersistenceTests.swift */; };
+		282240A744DCBEB119B6C971 /* ThirdPartyServicesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44115AB24FDDEE3D7B7182C4 /* ThirdPartyServicesTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		09D2C9B68D1C3FEFD3C78AC1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 244210E48437B6556980A702 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 52C2405C336DF31291044156;
+			remoteInfo = StreamTube;
+		};
+		791438BE91DD092C6603ABC5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 244210E48437B6556980A702 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 86FDC66D5D9C682E71C426A2;
+			remoteInfo = "StreamTube-macOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AE3F7B1E1A933FF13DBBAF0C /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RootView.swift"; sourceTree = "<group>"; };
+		AADF817CAAA46DF078455155 /* StreamTubeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StreamTubeApp.swift"; sourceTree = "<group>"; };
+		761D8F6532488DBFF968BFD6 /* AccountStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AccountStore.swift"; sourceTree = "<group>"; };
+		5509311932164AE3FFAA2396 /* DownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DownloadManager.swift"; sourceTree = "<group>"; };
+		F7C53D12D6AC906A5984D415 /* LibraryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LibraryModels.swift"; sourceTree = "<group>"; };
+		E1D573D36103575E7E48873E /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models.swift"; sourceTree = "<group>"; };
+		E04F95BDFFD622DEFF3A6D9D /* SearchFilters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SearchFilters.swift"; sourceTree = "<group>"; };
+		45C14240C92BED67610807C0 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Settings.swift"; sourceTree = "<group>"; };
+		9706FF54FF2E046F7FDCF12C /* CommentsParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CommentsParser.swift"; sourceTree = "<group>"; };
+		198D18D577105BE6F643D0E8 /* HTTPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HTTPClient.swift"; sourceTree = "<group>"; };
+		89B2DECE0449FB0D5D236404 /* InnerTubeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "InnerTubeClient.swift"; sourceTree = "<group>"; };
+		E5D0421AA4872FE391A2E811 /* ItemCollector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ItemCollector.swift"; sourceTree = "<group>"; };
+		180620467BCEB825DF9C6EC4 /* LiveChatParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LiveChatParser.swift"; sourceTree = "<group>"; };
+		611959BFF02A078C2912DD85 /* RSSClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RSSClient.swift"; sourceTree = "<group>"; };
+		38B37C9395829F780BBCED4B /* ThirdPartyServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ThirdPartyServices.swift"; sourceTree = "<group>"; };
+		B6768B684265ACCB47EE5FA6 /* WatchNextParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WatchNextParser.swift"; sourceTree = "<group>"; };
+		EB281F4D8C4A70945F141321 /* YouTubeAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "YouTubeAPI.swift"; sourceTree = "<group>"; };
+		1B2346EF6FEB2B6110BEB2BB /* CaptionParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CaptionParser.swift"; sourceTree = "<group>"; };
+		EBCF54E403A875D47A70C6EC /* PlayerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlayerController.swift"; sourceTree = "<group>"; };
+		D88B6E87160D86BA3805F38C /* StreamResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StreamResolver.swift"; sourceTree = "<group>"; };
+		5AA30AC5EC93B7B0B2D3D954 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeychainStore.swift"; sourceTree = "<group>"; };
+		52E82DBB66B2149034F7A3FE /* LibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LibraryStore.swift"; sourceTree = "<group>"; };
+		5C157D151F54DE34C44E87D1 /* HLSPlaylist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HLSPlaylist.swift"; sourceTree = "<group>"; };
+		EBDB119D71144F81659DAF64 /* JSON.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "JSON.swift"; sourceTree = "<group>"; };
+		199D39BA8931B21216EE8A63 /* LinkParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LinkParser.swift"; sourceTree = "<group>"; };
+		D69B90AF3235DC9057844F10 /* AccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AccountView.swift"; sourceTree = "<group>"; };
+		5322B55D0D10A1CB15D8A131 /* ChannelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ChannelView.swift"; sourceTree = "<group>"; };
+		7C6293B2D442BD5B12EB7213 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components.swift"; sourceTree = "<group>"; };
+		1E3026EE0829668CD3AC2527 /* DownloadsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DownloadsView.swift"; sourceTree = "<group>"; };
+		D3B86C993125F839A0028DEA /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HomeView.swift"; sourceTree = "<group>"; };
+		EED83E5A0031A2C7C5EADADB /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LibraryView.swift"; sourceTree = "<group>"; };
+		E8C94CA6185C5124AAE14E2D /* LocalPlaylistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LocalPlaylistView.swift"; sourceTree = "<group>"; };
+		B5233F0718236AA607DDDCCC /* Navigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Navigation.swift"; sourceTree = "<group>"; };
+		332B1AB8320E5A8E310E6378 /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlayerView.swift"; sourceTree = "<group>"; };
+		B57BFADBC65801FB6D551852 /* PlaylistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlaylistView.swift"; sourceTree = "<group>"; };
+		1DF3CE0F4C4B96C7BC59E97B /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SearchView.swift"; sourceTree = "<group>"; };
+		252FEAF06A6C1462B16F1D34 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		06A1844379C36421C3287603 /* ShortsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ShortsView.swift"; sourceTree = "<group>"; };
+		A39FCF9861639216AD49D9C1 /* SubscriptionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SubscriptionsView.swift"; sourceTree = "<group>"; };
+		4E721717AC0ABC2AD2F54258 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme.swift"; sourceTree = "<group>"; };
+		70327C0A6998AFA09AF64BF6 /* WatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WatchView.swift"; sourceTree = "<group>"; };
+		CAB0A194681673EB72F9FA60 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		0BB759901A4E7F5D459E4A78 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = "PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		0CB5075A23B157FE419D7566 /* Info-iOS.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info-iOS.plist"; sourceTree = "<group>"; };
+		BC6C1D71F5F5B88729D1BA6B /* Info-macOS.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info-macOS.plist"; sourceTree = "<group>"; };
+		8978A3EE541AC4A3B32FE10A /* StreamTube-macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "StreamTube-macOS.entitlements"; sourceTree = "<group>"; };
+		4C8D7216AF4E5FD109EB3403 /* CaptionParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CaptionParserTests.swift"; sourceTree = "<group>"; };
+		98C19C9929D24BD4D947261A /* HLSPlaylistTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HLSPlaylistTests.swift"; sourceTree = "<group>"; };
+		ED695278658FDB437F432B47 /* ItemCollectorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ItemCollectorTests.swift"; sourceTree = "<group>"; };
+		C345D1D2E3C5C509E780C836 /* LinkParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LinkParserTests.swift"; sourceTree = "<group>"; };
+		EB652FA818D6E1B8CCA90045 /* ParsingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ParsingTests.swift"; sourceTree = "<group>"; };
+		6021CB5ED9B24B9119124D7A /* SearchFiltersTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SearchFiltersTests.swift"; sourceTree = "<group>"; };
+		58AEBA8D67BE4F57135A49AF /* SettingsPersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsPersistenceTests.swift"; sourceTree = "<group>"; };
+		44115AB24FDDEE3D7B7182C4 /* ThirdPartyServicesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ThirdPartyServicesTests.swift"; sourceTree = "<group>"; };
+		D9BF204422DF35714D62C047 /* StreamTube.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "StreamTube.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1C4D89777E8FBE163BA49C7 /* StreamTube.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "StreamTube.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC12A3CDC95E0D50A2CFB1F8 /* StreamTubeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "StreamTubeTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF1A828A38F8E8C8502775A1 /* StreamTube-macOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "StreamTube-macOSTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7ECEF83512D6B57090871C55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		63D76C2AB3712CD056726709 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		217768A0540F1D3FEC51380F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FD09AFBD9EC5669930B54E56 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0596BBDB4DCC95D5D4F10C = {
+			isa = PBXGroup;
+			children = (
+				18FA2C46E018B10F85BC1422 /* StreamTube */,
+				F6809BF78D19C7F6E1A07086 /* StreamTubeTests */,
+				AE7805B56D1DCAFAA071416F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AE7805B56D1DCAFAA071416F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D9BF204422DF35714D62C047 /* StreamTube.app */,
+				A1C4D89777E8FBE163BA49C7 /* StreamTube.app */,
+				FC12A3CDC95E0D50A2CFB1F8 /* StreamTubeTests.xctest */,
+				CF1A828A38F8E8C8502775A1 /* StreamTube-macOSTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		18FA2C46E018B10F85BC1422 /* StreamTube */ = {
+			isa = PBXGroup;
+			children = (
+				9D9CB49DDB193E9EEBF3F446 /* App */,
+				45B057C2823E3436EE5779D6 /* Core */,
+				A5AC10502C0E423354321191 /* Resources */,
+				94839AB3307F25F8ED9E6A82 /* UI */,
+			);
+			path = StreamTube;
+			sourceTree = "<group>";
+		};
+		9D9CB49DDB193E9EEBF3F446 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AE3F7B1E1A933FF13DBBAF0C /* RootView.swift */,
+				AADF817CAAA46DF078455155 /* StreamTubeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		45B057C2823E3436EE5779D6 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				28471371F26F1B242DB840EB /* Account */,
+				FC70FC3C9141AF9F654D2A58 /* Download */,
+				2055216D72021F5F5E814020 /* Models */,
+				FEFD33F053CCA238B0616198 /* Networking */,
+				E3B7E4B42C759F14D384D3B2 /* Playback */,
+				F18590C2D6D3851242F3080F /* Storage */,
+				B13BB28AE7405404B076FEBC /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		28471371F26F1B242DB840EB /* Account */ = {
+			isa = PBXGroup;
+			children = (
+				761D8F6532488DBFF968BFD6 /* AccountStore.swift */,
+			);
+			path = Account;
+			sourceTree = "<group>";
+		};
+		FC70FC3C9141AF9F654D2A58 /* Download */ = {
+			isa = PBXGroup;
+			children = (
+				5509311932164AE3FFAA2396 /* DownloadManager.swift */,
+			);
+			path = Download;
+			sourceTree = "<group>";
+		};
+		2055216D72021F5F5E814020 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F7C53D12D6AC906A5984D415 /* LibraryModels.swift */,
+				E1D573D36103575E7E48873E /* Models.swift */,
+				E04F95BDFFD622DEFF3A6D9D /* SearchFilters.swift */,
+				45C14240C92BED67610807C0 /* Settings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FEFD33F053CCA238B0616198 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				9706FF54FF2E046F7FDCF12C /* CommentsParser.swift */,
+				198D18D577105BE6F643D0E8 /* HTTPClient.swift */,
+				89B2DECE0449FB0D5D236404 /* InnerTubeClient.swift */,
+				E5D0421AA4872FE391A2E811 /* ItemCollector.swift */,
+				180620467BCEB825DF9C6EC4 /* LiveChatParser.swift */,
+				611959BFF02A078C2912DD85 /* RSSClient.swift */,
+				38B37C9395829F780BBCED4B /* ThirdPartyServices.swift */,
+				B6768B684265ACCB47EE5FA6 /* WatchNextParser.swift */,
+				EB281F4D8C4A70945F141321 /* YouTubeAPI.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		E3B7E4B42C759F14D384D3B2 /* Playback */ = {
+			isa = PBXGroup;
+			children = (
+				1B2346EF6FEB2B6110BEB2BB /* CaptionParser.swift */,
+				EBCF54E403A875D47A70C6EC /* PlayerController.swift */,
+				D88B6E87160D86BA3805F38C /* StreamResolver.swift */,
+			);
+			path = Playback;
+			sourceTree = "<group>";
+		};
+		F18590C2D6D3851242F3080F /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				5AA30AC5EC93B7B0B2D3D954 /* KeychainStore.swift */,
+				52E82DBB66B2149034F7A3FE /* LibraryStore.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		B13BB28AE7405404B076FEBC /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				5C157D151F54DE34C44E87D1 /* HLSPlaylist.swift */,
+				EBDB119D71144F81659DAF64 /* JSON.swift */,
+				199D39BA8931B21216EE8A63 /* LinkParser.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A5AC10502C0E423354321191 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AAE147FC61A9F52F2FB3E2A8 /* Config */,
+				CAB0A194681673EB72F9FA60 /* Assets.xcassets */,
+				0BB759901A4E7F5D459E4A78 /* PrivacyInfo.xcprivacy */,
+				8978A3EE541AC4A3B32FE10A /* StreamTube-macOS.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AAE147FC61A9F52F2FB3E2A8 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				0CB5075A23B157FE419D7566 /* Info-iOS.plist */,
+				BC6C1D71F5F5B88729D1BA6B /* Info-macOS.plist */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		94839AB3307F25F8ED9E6A82 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				D69B90AF3235DC9057844F10 /* AccountView.swift */,
+				5322B55D0D10A1CB15D8A131 /* ChannelView.swift */,
+				7C6293B2D442BD5B12EB7213 /* Components.swift */,
+				1E3026EE0829668CD3AC2527 /* DownloadsView.swift */,
+				D3B86C993125F839A0028DEA /* HomeView.swift */,
+				EED83E5A0031A2C7C5EADADB /* LibraryView.swift */,
+				E8C94CA6185C5124AAE14E2D /* LocalPlaylistView.swift */,
+				B5233F0718236AA607DDDCCC /* Navigation.swift */,
+				332B1AB8320E5A8E310E6378 /* PlayerView.swift */,
+				B57BFADBC65801FB6D551852 /* PlaylistView.swift */,
+				1DF3CE0F4C4B96C7BC59E97B /* SearchView.swift */,
+				252FEAF06A6C1462B16F1D34 /* SettingsView.swift */,
+				06A1844379C36421C3287603 /* ShortsView.swift */,
+				A39FCF9861639216AD49D9C1 /* SubscriptionsView.swift */,
+				4E721717AC0ABC2AD2F54258 /* Theme.swift */,
+				70327C0A6998AFA09AF64BF6 /* WatchView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		F6809BF78D19C7F6E1A07086 /* StreamTubeTests */ = {
+			isa = PBXGroup;
+			children = (
+				4C8D7216AF4E5FD109EB3403 /* CaptionParserTests.swift */,
+				98C19C9929D24BD4D947261A /* HLSPlaylistTests.swift */,
+				ED695278658FDB437F432B47 /* ItemCollectorTests.swift */,
+				C345D1D2E3C5C509E780C836 /* LinkParserTests.swift */,
+				EB652FA818D6E1B8CCA90045 /* ParsingTests.swift */,
+				6021CB5ED9B24B9119124D7A /* SearchFiltersTests.swift */,
+				58AEBA8D67BE4F57135A49AF /* SettingsPersistenceTests.swift */,
+				44115AB24FDDEE3D7B7182C4 /* ThirdPartyServicesTests.swift */,
+			);
+			path = StreamTubeTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		52C2405C336DF31291044156 /* StreamTube */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C37075A86265E5DC42F1511C /* Build configuration list for PBXNativeTarget "StreamTube" */;
+			buildPhases = (
+				909072AEBDB4973D576388C8 /* Sources */,
+				7ECEF83512D6B57090871C55 /* Frameworks */,
+				753BBC925F2F2090E1D9867A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StreamTube;
+			productName = StreamTube;
+			productReference = D9BF204422DF35714D62C047 /* StreamTube.app */;
+			productType = "com.apple.product-type.application";
+		};
+		86FDC66D5D9C682E71C426A2 /* StreamTube-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2C03CFA07B24D924C8480D6E /* Build configuration list for PBXNativeTarget "StreamTube-macOS" */;
+			buildPhases = (
+				BF5D1903806CF492CE2D9285 /* Sources */,
+				63D76C2AB3712CD056726709 /* Frameworks */,
+				D56578BF4EA94E52B3E712FE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "StreamTube-macOS";
+			productName = StreamTube;
+			productReference = A1C4D89777E8FBE163BA49C7 /* StreamTube.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4D92A75BCF94DC70EF435EF1 /* StreamTubeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB6BF152F845BBA6BD49D5A1 /* Build configuration list for PBXNativeTarget "StreamTubeTests" */;
+			buildPhases = (
+				ADA8C32AF389199A3D97EC92 /* Sources */,
+				217768A0540F1D3FEC51380F /* Frameworks */,
+				DCF80C674348FD0F3C492F32 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8085A314CB73F7C40A006284 /* PBXTargetDependency */,
+			);
+			name = StreamTubeTests;
+			productName = StreamTubeTests;
+			productReference = FC12A3CDC95E0D50A2CFB1F8 /* StreamTubeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7238C03C3C6ECE01661F5395 /* StreamTube-macOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C2841D34F176CC135F9CAF1 /* Build configuration list for PBXNativeTarget "StreamTube-macOSTests" */;
+			buildPhases = (
+				A6347026933A3CDAD5BF394D /* Sources */,
+				FD09AFBD9EC5669930B54E56 /* Frameworks */,
+				9A119F69F14171C1403805DB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				274E45DE800FB219D85323FE /* PBXTargetDependency */,
+			);
+			name = "StreamTube-macOSTests";
+			productName = "StreamTube-macOSTests";
+			productReference = CF1A828A38F8E8C8502775A1 /* StreamTube-macOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		244210E48437B6556980A702 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					52C2405C336DF31291044156 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					86FDC66D5D9C682E71C426A2 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					4D92A75BCF94DC70EF435EF1 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 52C2405C336DF31291044156;
+					};
+					7238C03C3C6ECE01661F5395 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 86FDC66D5D9C682E71C426A2;
+					};
+				};
+			};
+			buildConfigurationList = 9F6B1A7BCFF26D263B843F95 /* Build configuration list for PBXProject "StreamTube" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA0596BBDB4DCC95D5D4F10C;
+			productRefGroup = AE7805B56D1DCAFAA071416F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				52C2405C336DF31291044156 /* StreamTube */,
+				86FDC66D5D9C682E71C426A2 /* StreamTube-macOS */,
+				4D92A75BCF94DC70EF435EF1 /* StreamTubeTests */,
+				7238C03C3C6ECE01661F5395 /* StreamTube-macOSTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		753BBC925F2F2090E1D9867A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				662BA0387790921FC0E48AB0 /* Assets.xcassets in Resources */,
+				8D22D18426D4B51E7FADEA1C /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D56578BF4EA94E52B3E712FE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F36268FF9A215FC7B5A2F4F /* Assets.xcassets in Resources */,
+				5B3A9E45593C305C52E60C89 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCF80C674348FD0F3C492F32 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9A119F69F14171C1403805DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		909072AEBDB4973D576388C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EC2C2206801D6D1461C2FF15 /* RootView.swift in Sources */,
+				7A187FF1865501F2A835A3F1 /* StreamTubeApp.swift in Sources */,
+				C28C64BF07136B2735CBF57B /* AccountStore.swift in Sources */,
+				E457F109A6B3B898CC6F8F33 /* DownloadManager.swift in Sources */,
+				E7866804CC11C0DEB4E9F593 /* LibraryModels.swift in Sources */,
+				65C46A1F812428CCA48D0E62 /* Models.swift in Sources */,
+				1F6D1228B4390989863A33FC /* SearchFilters.swift in Sources */,
+				FDDF5D026E24BB262804D03A /* Settings.swift in Sources */,
+				7B3614A73A77F5F887603B3E /* CommentsParser.swift in Sources */,
+				4C65C3B8E7D47F2F5FD2895A /* HTTPClient.swift in Sources */,
+				AEB2C64300E5070300635DED /* InnerTubeClient.swift in Sources */,
+				95C0D85D5D29022A789FCC6F /* ItemCollector.swift in Sources */,
+				95A889370BDE66C52B758AB0 /* LiveChatParser.swift in Sources */,
+				294C0ED3EFD33A96D622BA85 /* RSSClient.swift in Sources */,
+				7DB190DE419FC6979B515DA4 /* ThirdPartyServices.swift in Sources */,
+				43D7115A17C8C4662E897523 /* WatchNextParser.swift in Sources */,
+				F2FF1EA1FA3C80575228025C /* YouTubeAPI.swift in Sources */,
+				83866EA54854B36605B0F0AC /* CaptionParser.swift in Sources */,
+				6FC6ABA5CA802BF4420E1BAC /* PlayerController.swift in Sources */,
+				4CBCB351161DDC4967331887 /* StreamResolver.swift in Sources */,
+				3AC1BA0934C2FD735C01C75B /* KeychainStore.swift in Sources */,
+				015503A97DB8252E81603FFD /* LibraryStore.swift in Sources */,
+				F33A7A5FCDFF8172CBB22835 /* HLSPlaylist.swift in Sources */,
+				329E6545FFC5616A1DD27337 /* JSON.swift in Sources */,
+				1BBE54D21EA8915C3E307336 /* LinkParser.swift in Sources */,
+				B0980423ED6666CA7F041393 /* AccountView.swift in Sources */,
+				251F6A47C155D309E58F514F /* ChannelView.swift in Sources */,
+				262406776A96179A8CDAF387 /* Components.swift in Sources */,
+				603BF22EC12461EACF70F691 /* DownloadsView.swift in Sources */,
+				503B6385B5E32FB01533C6A6 /* HomeView.swift in Sources */,
+				F357D9CB0C65CAB8A6624EE5 /* LibraryView.swift in Sources */,
+				35A0713249DC7122073BF2EE /* LocalPlaylistView.swift in Sources */,
+				A04189F5544C39BBFCDAA13D /* Navigation.swift in Sources */,
+				3E5FFC7403396CA63675F33C /* PlayerView.swift in Sources */,
+				26831B2722BB26F07AC74ECC /* PlaylistView.swift in Sources */,
+				6D88DA8CA23C5753919F7049 /* SearchView.swift in Sources */,
+				3E4286D06C515FB2497DE9A4 /* SettingsView.swift in Sources */,
+				E05C79DE8F21A0D488FD127A /* ShortsView.swift in Sources */,
+				E549DEE116F0B77DF29D9977 /* SubscriptionsView.swift in Sources */,
+				DFA986780A8B596687F562BA /* Theme.swift in Sources */,
+				558D8660061E2EA43B213EBE /* WatchView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BF5D1903806CF492CE2D9285 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CD4AAFC204B73E71BEB25929 /* RootView.swift in Sources */,
+				C1ADCAE8AB715E00FDC585C5 /* StreamTubeApp.swift in Sources */,
+				A2DA2CFE7E83F8AEE503A65D /* AccountStore.swift in Sources */,
+				33F19B5304F77E8C6E8C6A89 /* DownloadManager.swift in Sources */,
+				70C8A4FD21AB446F2FE48AEC /* LibraryModels.swift in Sources */,
+				80BC966645D50C6F6622002C /* Models.swift in Sources */,
+				51ED9B3B314E9C4B95011EB4 /* SearchFilters.swift in Sources */,
+				2FE63DF011B78C77EBF3DC88 /* Settings.swift in Sources */,
+				721D7F2C72A9DFD688F51066 /* CommentsParser.swift in Sources */,
+				1C0BFEE1153E55E6DAE5401A /* HTTPClient.swift in Sources */,
+				581E6FD8AE95965F73B0CAD2 /* InnerTubeClient.swift in Sources */,
+				584EF131D12B506762637F3F /* ItemCollector.swift in Sources */,
+				0EFA9D3DE350851703147850 /* LiveChatParser.swift in Sources */,
+				B978042D4E798D1EF525279A /* RSSClient.swift in Sources */,
+				E9A9B7F3B0764222F1AF33F9 /* ThirdPartyServices.swift in Sources */,
+				C3126BFDE64CF23F1A7ECF12 /* WatchNextParser.swift in Sources */,
+				27F2D3BFF40B9C69373E0FF3 /* YouTubeAPI.swift in Sources */,
+				E1515723DD4DA977761ECB98 /* CaptionParser.swift in Sources */,
+				674F0DBEC097FA641630BFAD /* PlayerController.swift in Sources */,
+				EB9887A410B0B28A0CEC3868 /* StreamResolver.swift in Sources */,
+				939297BEAD9FCC5CF86586AB /* KeychainStore.swift in Sources */,
+				DCD1F2BEFF6BAC2FACA7CA93 /* LibraryStore.swift in Sources */,
+				F609D8E343123708AF9F384F /* HLSPlaylist.swift in Sources */,
+				DB9F6E388D7DEF55E7234E1D /* JSON.swift in Sources */,
+				6E88AD217CE0C506F6C0460A /* LinkParser.swift in Sources */,
+				5285988B38D570B2D399EC7A /* AccountView.swift in Sources */,
+				333CDFD342D60A83D21E19E2 /* ChannelView.swift in Sources */,
+				1E3E6AC4234B266FA00836B8 /* Components.swift in Sources */,
+				0CE247F0C6BF82C946266043 /* DownloadsView.swift in Sources */,
+				4553DB329175F2177052257A /* HomeView.swift in Sources */,
+				DD40D857472355D30E2796E2 /* LibraryView.swift in Sources */,
+				3DBB80ABC2CCE04DEB980875 /* LocalPlaylistView.swift in Sources */,
+				E26A115E1BA4C05DE6E14BA2 /* Navigation.swift in Sources */,
+				B4928B29C39185BDB74BB174 /* PlayerView.swift in Sources */,
+				0E111C5E3213ECBB95991C33 /* PlaylistView.swift in Sources */,
+				1DF827963FD06DEBF71E17EB /* SearchView.swift in Sources */,
+				DA4D494C6AA94799899B3057 /* SettingsView.swift in Sources */,
+				54E1FE0F1DE07B16653B9CB5 /* ShortsView.swift in Sources */,
+				19655F5065590EA8DD3D8F75 /* SubscriptionsView.swift in Sources */,
+				E0F3C59CD667F97C2BC47735 /* Theme.swift in Sources */,
+				2068B104CE8D1C278565A26C /* WatchView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ADA8C32AF389199A3D97EC92 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A21E63990558FEC80F193B23 /* CaptionParserTests.swift in Sources */,
+				2E2DA8887FEC0BBCE74FE940 /* HLSPlaylistTests.swift in Sources */,
+				344F2192527959E5ABBF6904 /* ItemCollectorTests.swift in Sources */,
+				4354336A7D10FEFBF22A4AE0 /* LinkParserTests.swift in Sources */,
+				EB489188BB78D12AFB7D5B21 /* ParsingTests.swift in Sources */,
+				F13EFF7F469B1D4B0AA6D49F /* SearchFiltersTests.swift in Sources */,
+				B5732496D2736DFD61BDF014 /* SettingsPersistenceTests.swift in Sources */,
+				3D7004A200CE45A581132547 /* ThirdPartyServicesTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6347026933A3CDAD5BF394D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				61FA090AEA500702B554D145 /* CaptionParserTests.swift in Sources */,
+				9D1FAD40D27CB8B1A8112D9D /* HLSPlaylistTests.swift in Sources */,
+				63C32C5A8D6B73FC5D8C02FB /* ItemCollectorTests.swift in Sources */,
+				7CAC757E9943A0D7D7610DD4 /* LinkParserTests.swift in Sources */,
+				9E9D16D9503B9EB858FF3AEF /* ParsingTests.swift in Sources */,
+				B42570224EF35453776F45D0 /* SearchFiltersTests.swift in Sources */,
+				4314ACBD018D513B55D1ABDA /* SettingsPersistenceTests.swift in Sources */,
+				282240A744DCBEB119B6C971 /* ThirdPartyServicesTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8085A314CB73F7C40A006284 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 52C2405C336DF31291044156 /* StreamTube */;
+			targetProxy = 09D2C9B68D1C3FEFD3C78AC1 /* PBXContainerItemProxy */;
+		};
+		274E45DE800FB219D85323FE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 86FDC66D5D9C682E71C426A2 /* StreamTube-macOS */;
+			targetProxy = 791438BE91DD092C6603ABC5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		184B519F8E1416CCE38CFFD7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)", );
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = "5.0";
+			};
+			name = Debug;
+		};
+		A824290273A346217D9BE6F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = "5.0";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		67867D8AA3D6BA1527500ABF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "StreamTube/Resources/Config/Info-iOS.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+				MARKETING_VERSION = "1.0.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.streamtube.apple";
+				PRODUCT_NAME = StreamTube;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		89C132A1D7BBC75294A8EF28 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "StreamTube/Resources/Config/Info-iOS.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+				MARKETING_VERSION = "1.0.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.streamtube.apple";
+				PRODUCT_NAME = StreamTube;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5ED56C939D695CFDB36B9ECD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "StreamTube/Resources/StreamTube-macOS.entitlements";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "StreamTube/Resources/Config/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", );
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				MARKETING_VERSION = "1.0.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.streamtube.apple";
+				PRODUCT_NAME = StreamTube;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		ABEE327A22FC830F4A8A2909 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "StreamTube/Resources/StreamTube-macOS.entitlements";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "StreamTube/Resources/Config/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", );
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				MARKETING_VERSION = "1.0.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.streamtube.apple";
+				PRODUCT_NAME = StreamTube;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		71BA3B04E5FC11F2817E01E0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				MARKETING_VERSION = "1.0.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.streamtube.apple.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StreamTube.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StreamTube";
+			};
+			name = Debug;
+		};
+		AF5DCF96EE410A821E1FDA89 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				MARKETING_VERSION = "1.0.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.streamtube.apple.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StreamTube.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StreamTube";
+			};
+			name = Release;
+		};
+		5F2DFBE22D4148CB9842DAE4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", "@loader_path/../Frameworks", );
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				MARKETING_VERSION = "1.0.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.streamtube.apple.macos.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StreamTube.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StreamTube";
+			};
+			name = Debug;
+		};
+		389E2EB8BBEF013D6F3A6969 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", "@loader_path/../Frameworks", );
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				MARKETING_VERSION = "1.0.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.streamtube.apple.macos.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StreamTube.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StreamTube";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9F6B1A7BCFF26D263B843F95 /* Build configuration list for PBXProject "StreamTube" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				184B519F8E1416CCE38CFFD7 /* Debug */,
+				A824290273A346217D9BE6F4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C37075A86265E5DC42F1511C /* Build configuration list for PBXNativeTarget "StreamTube" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				67867D8AA3D6BA1527500ABF /* Debug */,
+				89C132A1D7BBC75294A8EF28 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2C03CFA07B24D924C8480D6E /* Build configuration list for PBXNativeTarget "StreamTube-macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5ED56C939D695CFDB36B9ECD /* Debug */,
+				ABEE327A22FC830F4A8A2909 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB6BF152F845BBA6BD49D5A1 /* Build configuration list for PBXNativeTarget "StreamTubeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71BA3B04E5FC11F2817E01E0 /* Debug */,
+				AF5DCF96EE410A821E1FDA89 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7C2841D34F176CC135F9CAF1 /* Build configuration list for PBXNativeTarget "StreamTube-macOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F2DFBE22D4148CB9842DAE4 /* Debug */,
+				389E2EB8BBEF013D6F3A6969 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 244210E48437B6556980A702 /* Project object */;
+}
