@@ -43,7 +43,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/home.png" alt="Giao diện Stream Tube" width="900">
+  <img src="docs/screenshots/home-vi.png" alt="Giao diện Stream Tube" width="900">
 </p>
 
 ---
