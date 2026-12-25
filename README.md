@@ -15,11 +15,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20Android%20%7C%20macOS%20%7C%20iOS-0078D6" alt="Windows, Linux, Android, macOS, and iOS">
-  <img src="https://img.shields.io/github/v/release/Avaneesh-Inamdar/Stream-Tube-Desktop?include_prereleases&sort=semver&label=release" alt="Latest release">
+  <a href="#tải-về-và-cài-đặt"><img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20Android%20%7C%20macOS%20%7C%20iOS-0078D6" alt="Windows, Linux, Android, macOS, and iOS"></a>
+  <a href="https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases"><img src="https://img.shields.io/github/v/release/Avaneesh-Inamdar/Stream-Tube-Desktop?include_prereleases&sort=semver&label=release" alt="Latest release"></a>
   <a href="https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases"><img src="https://img.shields.io/github/downloads/Avaneesh-Inamdar/Stream-Tube-Desktop/total?label=downloads&color=FF0033&cacheSeconds=3600" alt="Total downloads"></a>
-  <img src="https://img.shields.io/badge/built%20with-Rust%20%26%20Kotlin%20%26%20Swift-B7410E" alt="Rust, Kotlin and Swift">
-  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
+  <a href="#-tiếng-việt"><img src="https://img.shields.io/badge/built%20with-Rust%20%26%20Kotlin%20%26%20Swift-B7410E" alt="Rust, Kotlin and Swift"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license"></a>
 </p>
 
 <p align="center">
