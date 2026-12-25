@@ -30,6 +30,7 @@ final class SearchFiltersTests: XCTestCase {
     func testEncodingIncludesEverySelectedOption() {
         var filters = SearchFilters()
         filters.sort = 3
+        filters.date = 1
         filters.type = 1
         filters.duration = 2
         filters.hd = true
@@ -39,7 +40,7 @@ final class SearchFiltersTests: XCTestCase {
         filters.fourK = true
         filters.hdr = true
 
-        XCTAssertEqual(filters.activeCount, 9)
+        XCTAssertEqual(filters.activeCount, 10)
         guard let encoded = filters.encode(), let data = Data(base64Encoded: encoded) else {
             return XCTFail("Expected a base64 encoded protobuf payload")
         }

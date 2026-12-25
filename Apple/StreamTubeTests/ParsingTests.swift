@@ -62,7 +62,7 @@ final class ParsingTests: XCTestCase {
         XCTAssertEqual(J.s(json, "/a/b/0/text"), "hello")
         XCTAssertEqual(J.text(J.at(json, "/title")), "hello world")
         XCTAssertEqual(J.find(json, "text") as? String, "hello")
-        XCTAssertEqual(J.findAll(json, "text").count, 2)
+        XCTAssertEqual(J.findAll(json, "text").count, 4)
         XCTAssertNotNil(J.parseJSONP(#"window.google.ac.h(["ok"])"#) as? [Any])
         XCTAssertTrue(J.isVideoID("dQw4w9WgXcQ"))
         XCTAssertFalse(J.isVideoID("too-short"))

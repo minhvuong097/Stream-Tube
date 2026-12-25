@@ -137,6 +137,7 @@ private enum MacSection: String, CaseIterable, Identifiable, Hashable {
     }
 }
 
+#if os(macOS)
 struct MacRootView: View {
     @EnvironmentObject private var settingsStore: SettingsStore
     @State private var section: MacSection = .home
@@ -196,3 +197,4 @@ struct MacRootView: View {
         }
     }
 }
+#endif

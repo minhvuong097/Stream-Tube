@@ -67,13 +67,19 @@ actor HTTPClient {
                 dictionary[kCFNetworkProxiesHTTPEnable as String] = 1
                 dictionary[kCFNetworkProxiesHTTPProxy as String] = host
                 dictionary[kCFNetworkProxiesHTTPPort as String] = port
+                #if os(macOS)
                 dictionary[kCFNetworkProxiesHTTPSEnable as String] = 1
                 dictionary[kCFNetworkProxiesHTTPSProxy as String] = host
                 dictionary[kCFNetworkProxiesHTTPSPort as String] = port
+                #endif
+                // On iOS the HTTP proxy keys apply to HTTPS requests too; the
+                // separate HTTPS keys are only declared on macOS.
             } else if proxy.type == .socks {
-                dictionary[kCFNetworkProxiesSOCKSEnable as String] = 1
-                dictionary[kCFNetworkProxiesSOCKSProxy as String] = host
-                dictionary[kCFNetworkProxiesSOCKSPort as String] = port
+                // CFNetwork marks the SOCKS constants unavailable on iOS but
+                // reads the same string keys from the proxy dictionary.
+                dictionary["SOCKSEnable"] = 1
+                dictionary["SOCKSProxy"] = host
+                dictionary["SOCKSPort"] = port
             }
             configuration.connectionProxyDictionary = dictionary
         }

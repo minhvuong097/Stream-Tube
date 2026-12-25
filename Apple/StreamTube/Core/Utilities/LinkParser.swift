@@ -76,14 +76,15 @@ enum LinkParser {
             }
             if let list = query["list"], !list.isEmpty { return .playlist(id: list) }
         }
+        if pathParts.first == "playlist", let list = query["list"], !list.isEmpty {
+            return .playlist(id: list)
+        }
         if pathParts.count >= 2 {
             switch pathParts[0] {
             case "shorts", "live", "embed", "v":
                 if J.isVideoID(pathParts[1]) {
                     return .video(id: pathParts[1], startSeconds: startSeconds(query["t"] ?? query["time_continue"]))
                 }
-            case "playlist":
-                if let list = query["list"], !list.isEmpty { return .playlist(id: list) }
             case "channel":
                 if J.isChannelID(pathParts[1]) { return .channel(id: pathParts[1]) }
             case "c", "user":
