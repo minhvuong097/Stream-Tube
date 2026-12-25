@@ -34,16 +34,16 @@
 </p>
 
 <p align="center">
-  <strong>📱 Stream Tube for Android is out!</strong>
+  <strong>📱 Stream Tube cho Android đã ra mắt!</strong>
 </p>
 
 <p align="center">
-  The same ad-free, private YouTube experience on your phone, with your Home, subscriptions and history synced from your Google account.<br>
-  <a href="https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/tag/android-v1.2.4"><b>Download StreamTube-Android-1.2.4.apk</b></a> · <a href="#stream-tube-for-android">See what it can do</a>
+  Trải nghiệm YouTube không quảng cáo, riêng tư tương tự ngay trên điện thoại — Trang chủ, đăng ký và lịch sử được đồng bộ từ tài khoản Google của bạn.<br>
+  <a href="https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/tag/android-v1.2.4"><b>Tải StreamTube-Android-1.2.4.apk</b></a> · <a href="#-tiếng-việt">Xem tính năng</a>
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/home.png" alt="Home feed" width="900">
+  <img src="docs/screenshots/home.png" alt="Giao diện Stream Tube" width="900">
 </p>
 
 ---
