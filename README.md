@@ -2,9 +2,7 @@
   <img src="assets/logo.png" alt="Stream Tube" width="120">
 </p>
 
-<div align="center">
-  <h1>Stream Tube</h1>
-</div>
+<h1 align="center">Stream Tube</h1>
 
 <p align="center">
   <strong>Ứng dụng YouTube gốc — không quảng cáo, không theo dõi — cho Windows, Linux, Android, macOS và iOS</strong><br>
@@ -24,9 +22,9 @@
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
 </p>
 
-<div align="center">
-  <h3>🍎 Stream Tube for Apple (macOS + iOS)</h3>
-</div>
+<p align="center">
+  <strong>🍎 Stream Tube for Apple (macOS + iOS)</strong>
+</p>
 
 <p align="center">
   Bản dựng sẵn cho iPhone/iPad và Mac:<br>
@@ -35,9 +33,9 @@
   <a href="Apple/README.md">Hướng dẫn &amp; mã nguồn</a>
 </p>
 
-<div align="center">
-  <h3>📱 Stream Tube for Android is out!</h3>
-</div>
+<p align="center">
+  <strong>📱 Stream Tube for Android is out!</strong>
+</p>
 
 <p align="center">
   The same ad-free, private YouTube experience on your phone, with your Home, subscriptions and history synced from your Google account.<br>
