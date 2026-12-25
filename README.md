@@ -11,7 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="README.vi.md"><b>🇻🇳 Tiếng Việt</b></a> ·
   <a href="https://github.com/minhvuong097/Stream-Tube/releases/tag/apple-build-2026-12-25"><b>🍎 Tải bản Apple</b></a>
 </p>
 
@@ -70,5 +69,15 @@
 
 **Tự build không cần máy Mac:** vào tab **Actions** → workflow **Apple** → **Run workflow**. Workflow dùng runner `macos-15-intel`, build và chạy kiểm thử cả macOS lẫn iOS Simulator, rồi xuất các artifact `StreamTube-macOS`, `StreamTube-iOS-Simulator`, `StreamTube-iOS-unsigned`. Bản build gần nhất đã pass toàn bộ (run [#51812947237](https://github.com/minhvuong097/Stream-Tube/actions/runs/51812947237)).
 
-📖 **Tài liệu đầy đủ bằng tiếng Việt:** [`README.vi.md`](README.vi.md) — mô tả chi tiết tính năng, cài đặt, build từ mã nguồn, kiến trúc dự án và ghi công.
+---
 
+## Đóng góp
+
+Pull request luôn được chào đón. Xem [`CONTRIBUTING.md`](CONTRIBUTING.md) để biết cách build, tiêu chí một PR dễ được duyệt và những gì sẽ không được chấp nhận.
+
+## Ghi công
+
+Stream Tube được xây dựng dựa trên công sức của nhiều dự án mã nguồn mở:
+[mpv](https://mpv.io), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [SponsorBlock](https://sponsor.ajay.app), [DeArrow](https://dearrow.ajay.app), [Return YouTube Dislike](https://returnyoutubedislike.com), [GPUI](https://www.gpui.rs), [FFmpeg](https://ffmpeg.org) và kho lưu trữ chú thích video do [Archive Team](https://wiki.archiveteam.org/index.php/YouTube/Annotations) lưu giữ.
+
+Cảm ơn tất cả mọi người đã đóng góp sửa lỗi và tính năng. Đây là dự án độc lập, không liên kết hay được YouTube hoặc Google bảo trợ.
