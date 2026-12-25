@@ -90,7 +90,7 @@ Trên máy CI không có chứng chỉ ký, thêm `CODE_SIGNING_ALLOWED=NO` sau 
 
 ### Không có máy Mac?
 
-Bạn vẫn biên dịch và chạy kiểm thử được nhờ GitHub Actions (miễn phí cho repository public), trên runner `macos-15` có sẵn Xcode:
+Bạn vẫn biên dịch và chạy kiểm thử được nhờ GitHub Actions (miễn phí cho repository public), trên runner `macos-15-intel` (macOS 15, Intel) có sẵn Xcode:
 
 1. Đưa mã nguồn (gồm `Apple/` và `.github/workflows/apple.yml`) lên một repository GitHub.
 2. Vào tab **Actions** → chọn workflow **Apple** → **Run workflow** (workflow cũng tự chạy khi push vào `main`/`master` hoặc mở pull request có thay đổi trong `Apple/`).
@@ -143,7 +143,7 @@ node Apple/scripts/generate_icons.mjs
 | `SettingsPersistenceTests.swift` | Round-trip `AppSettings`, trộn mặc định khi nâng cấp JSON, `LibraryData`, proxy, playlist hệ thống, tiến độ xem |
 | `ThirdPartyServicesTests.swift` | Hash prefix SponsorBlock / DeArrow, URL thumbnail DeArrow, hành động mặc định theo loại phân đoạn |
 
-GitHub Actions (`.github/workflows/apple.yml`, runner `macos-15`) kiểm tra project không lệch với script sinh, build + test macOS và build + test iOS Simulator, đồng thời tải lên các artifact `StreamTube-macOS`, `StreamTube-iOS-Simulator` và `StreamTube-iOS-unsigned`.
+GitHub Actions (`.github/workflows/apple.yml`, runner `macos-15-intel`) kiểm tra project không lệch với script sinh, build + test macOS và build + test iOS Simulator, đồng thời tải lên các artifact `StreamTube-macOS`, `StreamTube-iOS-Simulator` và `StreamTube-iOS-unsigned`.
 
 ## Cấu trúc thư mục
 

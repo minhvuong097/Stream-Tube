@@ -281,7 +281,7 @@ The `Android/StreamTube-Android/` directory contains the native Android app (ver
 
 The `Apple/` directory contains a separate native SwiftUI app that shares one core between **macOS 14+** and **iOS 17+**, built with AVFoundation and no third-party dependencies: Home, Shorts, search with filters, a local subscription feed (Atom/RSS), channels, playlists and library, a native AVPlayer with HLS / progressive playback, captions, SponsorBlock, DeArrow, Return YouTube Dislike, TV device-flow sign-in, offline downloads, proxy support and content filters.
 
-See [`Apple/README.md`](Apple/README.md) for features, project layout, build and test commands, and limitations. You do not need a Mac to compile or test it: push the repository to GitHub and the **Apple** workflow builds both platforms on a `macos-15` runner and uploads a macOS app zip, a Simulator app and an unsigned iPhone/iPad IPA as artifacts; see [Apple/README.md → Không có máy Mac?](Apple/README.md#không-có-máy-mac).
+See [`Apple/README.md`](Apple/README.md) for features, project layout, build and test commands, and limitations. You do not need a Mac to compile or test it: push the repository to GitHub and the **Apple** workflow builds both platforms on a `macos-15-intel` runner and uploads a macOS app zip, a Simulator app and an unsigned iPhone/iPad IPA as artifacts; see [Apple/README.md → Không có máy Mac?](Apple/README.md#không-có-máy-mac).
 
 ## Building
 
