@@ -39,7 +39,7 @@
 
 <p align="center">
   Trải nghiệm YouTube không quảng cáo, riêng tư tương tự ngay trên điện thoại — Trang chủ, đăng ký và lịch sử được đồng bộ từ tài khoản Google của bạn.<br>
-  <a href="https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/tag/android-v1.2.4"><b>Tải StreamTube-Android-1.2.4.apk</b></a> · <a href="#-tiếng-việt">Xem tính năng</a>
+  <a href="https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/tag/v1.2.5"><b>Tải StreamTube-Android-1.2.5.apk</b></a> · <a href="#-tiếng-việt">Xem tính năng</a>
 </p>
 
 <p align="center">
@@ -65,7 +65,7 @@
 | --- | --- | --- |
 | **iPhone / iPad** | iOS 17+ | [StreamTube-iOS-unsigned.ipa](https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-iOS-unsigned.ipa) — IPA chưa ký, cần ký bằng Sideloadly/AltStore với Apple ID cá nhân |
 | **Mac** | macOS 14+ (Apple Silicon) | [StreamTube-macOS.zip](https://github.com/minhvuong097/Stream-Tube/releases/download/apple-build-2026-12-25/StreamTube-macOS.zip) |
-| **Android** | Android 8.0+ | [StreamTube-Android-1.2.4.apk](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/tag/android-v1.2.4) |
+| **Android** | Android 8.0+ | [StreamTube-Android-1.2.5.apk](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/tag/v1.2.5) |
 | **Windows** | Windows 10/11 64-bit | [StreamTube-*-setup.exe / bản portable](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases) |
 | **Linux** | x86_64 | [.deb / .rpm / AppImage / .tar.gz](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases) |
 
